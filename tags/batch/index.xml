@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>batch on Seiri Tech Blog</title>
+    <title>Batch on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/batch/</link>
-    <description>Recent content in batch on Seiri Tech Blog</description>
+    <description>Recent content in Batch on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Wed, 15 Oct 2025 09:14:38 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/batch/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Wed, 15 Oct 2025 09:14:38 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/linux-batch-schedule/</guid>
-      <description>Linux で毎日自動的に Python スクリプトを実行し、Git にコミット・プッシュする方法 定期的に Python スクリプトを実行して、結果を Git に自動コミット・プッシュした</description>
+      <description>&lt;h2 id=&#34;linux-で毎日自動的に-python-スクリプトを実行しgit-にコミットプッシュする方法&#34;&gt;Linux で毎日自動的に Python スクリプトを実行し、Git にコミット・プッシュする方法&lt;/h2&gt;
+&lt;p&gt;定期的に Python スクリプトを実行して、結果を Git に自動コミット・プッシュしたい ── そんなときに便利なのが、Linux の &lt;strong&gt;cron（クロン）&lt;/strong&gt; 機能です。この記事では、「毎日日本時間 10 時に自動実行する」設定を例に、スクリプトの作り方からトラブル対処まで解説します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +25,24 @@
       <pubDate>Fri, 26 Apr 2024 09:55:48 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/folder-bulk-zip-by-cmd-batch/</guid>
-      <description>前提 7z をインストールしている 7z をインストールしていない場合は こちら からインストールしてください やり方 7z のインストール場所を確認する 例: D:\7-Zip CMD バ</description>
+      <description>&lt;h2 id=&#34;前提&#34;&gt;前提&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;7z をインストールしている&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;7z をインストールしていない場合は &lt;a href=&#34;https://7-zip.opensource.jp/download.html&#34;&gt;こちら&lt;/a&gt; からインストールしてください&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;やり方&#34;&gt;やり方&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;7z のインストール場所を確認する&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-cmd&#34; data-lang=&#34;cmd&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;例: D&lt;span style=&#34;color:#75715e&#34;&gt;:\7-Zip&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;2&#34;&gt;
+&lt;li&gt;CMD バッチファイルを作成する&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;下記ソースをコピーしてバッチファイルを作成し、さっきのパスを置き換えて、拡張子を &lt;code&gt;.bat&lt;/code&gt;として保存する。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -31,7 +51,11 @@
       <pubDate>Mon, 30 May 2022 19:45:23 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-data-loader-batch-export-edition/</guid>
-      <description>データローダとは データローダは、データを一括でインポートまたはエクスポートするためのクライアントアプリケーションです。Salesforce レ</description>
+      <description>&lt;h2 id=&#34;データローダとは&#34;&gt;データローダとは&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;データローダは、データを一括でインポートまたはエクスポートするためのクライアントアプリケーションです。Salesforce レコードの挿入、更新、削除、またはエクスポートに使用できます。&lt;br /&gt;
+データのインポート時には、カンマ区切り値 (CSV) ファイルまたはデータベース接続からデータローダの参照、抽出、および読み込みを実行できます。データのエクスポート時には、CSV ファイルが出力されます。&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     
     <item>
@@ -40,7 +64,11 @@
       <pubDate>Mon, 30 May 2022 19:05:22 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-data-loader-batch-import-edition/</guid>
-      <description>データローダとは データローダは、データを一括でインポートまたはエクスポートするためのクライアントアプリケーションです。Salesforce レ</description>
+      <description>&lt;h2 id=&#34;データローダとは&#34;&gt;データローダとは&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;データローダは、データを一括でインポートまたはエクスポートするためのクライアントアプリケーションです。Salesforce レコードの挿入、更新、削除、またはエクスポートに使用できます。&lt;br /&gt;
+データのインポート時には、カンマ区切り値 (CSV) ファイルまたはデータベース接続からデータローダの参照、抽出、および読み込みを実行できます。データのエクスポート時には、CSV ファイルが出力されます。&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     
   </channel>

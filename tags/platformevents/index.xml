@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/platformevents/</link>
     <description>Recent content in PlatformEvents on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Mon, 11 Jul 2022 16:45:24 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/platformevents/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,10 @@
       <pubDate>Mon, 11 Jul 2022 16:45:24 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-platform-event-description-and-usage/</guid>
-      <description>プラットフォームイベントの役割 プラットフォームイベントを使用し、リアルタイムイベントデータのやり取りによって、Salesforce のビジネス</description>
+      <description>&lt;h2 id=&#34;プラットフォームイベントの役割&#34;&gt;プラットフォームイベントの役割&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;プラットフォームイベントを使用し、リアルタイムイベントデータのやり取りによって、Salesforce のビジネスプロセスと外部アプリケーションを接続します。プラットフォームイベントは、データを含む安全で拡張性があるメッセージです。パブリッシャーは、サブスクライバーがリアルタイムで受信するイベントメッセージを公開します。公開されたデータをカスタマイズするには、プラットフォームイベント項目を定義します。&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     
   </channel>

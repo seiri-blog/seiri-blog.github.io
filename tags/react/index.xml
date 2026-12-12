@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/react/</link>
     <description>Recent content in React on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Mon, 22 Sep 2025 15:48:56 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/react/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Mon, 22 Sep 2025 15:48:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part11/</guid>
-      <description>React 入門：React Routerによるページ遷移 React でシングルページアプリ（SPA）を作るとき、複数のページに分けて表示するには React Router がよく使われ</description>
+      <description>&lt;h2 id=&#34;react-入門react-routerによるページ遷移&#34;&gt;React 入門：React Routerによるページ遷移&lt;/h2&gt;
+&lt;p&gt;React でシングルページアプリ（SPA）を作るとき、複数のページに分けて表示するには &lt;strong&gt;React Router&lt;/strong&gt; がよく使われます。React は基本的に 1 つの HTML しかレンダーしませんが、React Router を使うと、URL の変化に応じてコンポーネントを切り替えられます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +25,9 @@
       <pubDate>Mon, 22 Sep 2025 15:48:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part12/</guid>
-      <description>React 入門で知っておくべき注意点まとめ React はシンプルな UI ライブラリですが、「HTML・CSS・JavaScript とは少し違う考え方」が必要になり</description>
+      <description>&lt;h2 id=&#34;react-入門で知っておくべき注意点まとめ&#34;&gt;React 入門で知っておくべき注意点まとめ&lt;/h2&gt;
+&lt;p&gt;React はシンプルな UI ライブラリですが、「HTML・CSS・JavaScript とは少し違う考え方」が必要になります。&lt;br /&gt;
+ここでは、React を初めて学ぶときに注意すべきポイントを体系的に解説します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -31,7 +36,8 @@
       <pubDate>Mon, 22 Sep 2025 15:42:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part10/</guid>
-      <description>React 入門：コンポーネント間のデータ共有の基本 React ではコンポーネントを小さく分けて再利用する設計が基本です。しかし、複数のコンポーネントが同じデー</description>
+      <description>&lt;h2 id=&#34;react-入門コンポーネント間のデータ共有の基本&#34;&gt;React 入門：コンポーネント間のデータ共有の基本&lt;/h2&gt;
+&lt;p&gt;React ではコンポーネントを小さく分けて再利用する設計が基本です。しかし、複数のコンポーネントが同じデータにアクセスしたい場合、&lt;strong&gt;コンポーネント間でデータをどう共有するか&lt;/strong&gt;が課題になります。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -40,7 +46,8 @@
       <pubDate>Mon, 22 Sep 2025 15:38:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part9/</guid>
-      <description>React 入門：useCallbackで関数を最適化する React ではコンポーネントが再レンダーされるたびに、関数も毎回再生成されます。小規模なアプリでは問</description>
+      <description>&lt;h2 id=&#34;react-入門usecallbackで関数を最適化する&#34;&gt;React 入門：useCallbackで関数を最適化する&lt;/h2&gt;
+&lt;p&gt;React ではコンポーネントが再レンダーされるたびに、関数も毎回再生成されます。小規模なアプリでは問題にならないこともありますが、レンダーが多くなるコンポーネントや子コンポーネントに関数を渡す場合、&lt;strong&gt;無駄な再レンダーが発生してパフォーマンスに影響&lt;/strong&gt;することがあります。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -49,7 +56,8 @@
       <pubDate>Mon, 22 Sep 2025 15:32:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part8/</guid>
-      <description>React 入門：useEffectの実践的な使い方 React でコンポーネントを作っていると、「初回表示時にデータを取得したい」「特定の値が変わったときに処理</description>
+      <description>&lt;h2 id=&#34;react-入門useeffectの実践的な使い方&#34;&gt;React 入門：useEffectの実践的な使い方&lt;/h2&gt;
+&lt;p&gt;React でコンポーネントを作っていると、「初回表示時にデータを取得したい」「特定の値が変わったときに処理を実行したい」といった場面に出会います。そんなときに登場するのが &lt;strong&gt;useEffect フック&lt;/strong&gt; です。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -58,7 +66,8 @@
       <pubDate>Mon, 22 Sep 2025 15:29:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part7/</guid>
-      <description>React 入門：条件付きレンダリングの基本 アプリ開発をしていると「ある条件のときだけ表示したい」「ログインしているかどうかで画面を切り替えたい」とい</description>
+      <description>&lt;h2 id=&#34;react-入門条件付きレンダリングの基本&#34;&gt;React 入門：条件付きレンダリングの基本&lt;/h2&gt;
+&lt;p&gt;アプリ開発をしていると「ある条件のときだけ表示したい」「ログインしているかどうかで画面を切り替えたい」といった場面が必ず出てきます。React では、&lt;strong&gt;条件付きレンダリング（Conditional Rendering）&lt;/strong&gt; を使って、状況に応じた UI を柔軟に表示できます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -67,7 +76,8 @@
       <pubDate>Mon, 22 Sep 2025 15:28:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part6/</guid>
-      <description>React 入門：リストレンダリングとキーの重要性 React でデータを扱うとき、配列をもとに複数の要素を並べて表示するケースはよくあります。例えば「Todo リ</description>
+      <description>&lt;h2 id=&#34;react-入門リストレンダリングとキーの重要性&#34;&gt;React 入門：リストレンダリングとキーの重要性&lt;/h2&gt;
+&lt;p&gt;React でデータを扱うとき、配列をもとに複数の要素を並べて表示するケースはよくあります。例えば「Todo リスト」「商品一覧」「コメント一覧」などです。このように繰り返し要素を描画することを &lt;strong&gt;リストレンダリング&lt;/strong&gt; と呼びます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -76,7 +86,8 @@
       <pubDate>Mon, 22 Sep 2025 15:22:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part5/</guid>
-      <description>React 入門：イベントハンドリングの基本 React でインタラクティブな UI を作るには、イベントハンドリング が欠かせません。ユーザーがボタンをクリックしたり、</description>
+      <description>&lt;h2 id=&#34;react-入門イベントハンドリングの基本&#34;&gt;React 入門：イベントハンドリングの基本&lt;/h2&gt;
+&lt;p&gt;React でインタラクティブな UI を作るには、&lt;strong&gt;イベントハンドリング&lt;/strong&gt; が欠かせません。ユーザーがボタンをクリックしたり、入力フォームに文字を打ち込んだりすると、それに応じてアプリが反応します。今回は、React におけるイベントハンドリングの基本的な使い方を整理して紹介します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -85,7 +96,8 @@
       <pubDate>Mon, 22 Sep 2025 15:20:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part4/</guid>
-      <description>React 入門：Props と State の違い React を学び始めると、必ず登場する重要な概念が Props（プロップス） と State（ステート） です。どちらもコンポー</description>
+      <description>&lt;h2 id=&#34;react-入門props-と-state-の違い&#34;&gt;React 入門：Props と State の違い&lt;/h2&gt;
+&lt;p&gt;React を学び始めると、必ず登場する重要な概念が &lt;strong&gt;Props（プロップス）&lt;/strong&gt; と &lt;strong&gt;State（ステート）&lt;/strong&gt; です。どちらもコンポーネントが扱う「データ」に関係していますが、その役割や使い方には明確な違いがあります。今回は、この二つの概念を整理して理解しやすい形で紹介します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -94,7 +106,8 @@
       <pubDate>Mon, 22 Sep 2025 15:17:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part3/</guid>
-      <description>React 入門：コンポーネント作成の考え方 React を学び始めると最初に直面するのが「どこまでをコンポーネントに分けるべきか？」という悩みです。コンポーネン</description>
+      <description>&lt;h2 id=&#34;react-入門コンポーネント作成の考え方&#34;&gt;React 入門：コンポーネント作成の考え方&lt;/h2&gt;
+&lt;p&gt;React を学び始めると最初に直面するのが「どこまでをコンポーネントに分けるべきか？」という悩みです。コンポーネントはアプリを構成する部品ですが、適切に分けることでコードが整理され、再利用性や保守性も向上します。この記事では、初心者が押さえておきたい「コンポーネント作成の考え方」を解説します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -103,7 +116,9 @@
       <pubDate>Mon, 22 Sep 2025 15:13:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part2/</guid>
-      <description>クラスコンポーネントと関数コンポーネントの違い React を学び始めると必ず出てくるのが、「クラスコンポーネント」と「関数コンポーネント」 という 2 つの</description>
+      <description>&lt;h2 id=&#34;クラスコンポーネントと関数コンポーネントの違い&#34;&gt;クラスコンポーネントと関数コンポーネントの違い&lt;/h2&gt;
+&lt;p&gt;React を学び始めると必ず出てくるのが、&lt;strong&gt;「クラスコンポーネント」と「関数コンポーネント」&lt;/strong&gt; という 2 つの書き方です。&lt;br /&gt;
+最近の React では「関数コンポーネント + Hooks」が主流ですが、既存のコードや古い記事を読むとクラスコンポーネントが登場することもあります。この記事では両者の違いや使い分けについてわかりやすく解説していきます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -112,7 +127,8 @@
       <pubDate>Mon, 22 Sep 2025 14:49:46 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/react-introduction-part1/</guid>
-      <description>React 紹介 Web アプリやサービスを開発する上で、いまや欠かせない存在となっているのが React です。React は Meta（旧 Facebook）が開発したフロ</description>
+      <description>&lt;h2 id=&#34;react-紹介&#34;&gt;React 紹介&lt;/h2&gt;
+&lt;p&gt;Web アプリやサービスを開発する上で、いまや欠かせない存在となっているのが &lt;strong&gt;React&lt;/strong&gt; です。React は Meta（旧 Facebook）が開発したフロントエンドライブラリで、世界中のエンジニアに広く利用されています。シンプルな学習曲線でありながら、高い柔軟性と拡張性を持ち、個人開発から大規模サービスまで幅広く使えるのが魅力です。この記事では、これから React を学びたい人に向けて、基礎的な概念や実際のコード例を紹介します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -121,7 +137,25 @@
       <pubDate>Mon, 24 Jan 2022 18:11:28 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/application-creating-at-amplify-react/</guid>
-      <description>準備 下記コマンドを順番に実行し、Amplify-React での環境を構築する 1.AmplifyCLI をインストール npm install -g @aws-amplify/cli 2.Amplify を設定する amplify configure Specify the AWS Region ? region: # Your preferred region Specify the</description>
+      <description>&lt;h2 id=&#34;準備&#34;&gt;準備&lt;/h2&gt;
+&lt;p&gt;下記コマンドを順番に実行し、Amplify-React での環境を構築する&lt;/p&gt;
+&lt;p&gt;1.AmplifyCLI をインストール&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;npm install -g @aws-amplify/cli
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;2.Amplify を設定する&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;amplify configure
+Specify the AWS Region
+? region:  # Your preferred region
+Specify the username of the new IAM user:
+? user name:  # User name for Amplify IAM user
+Complete the user creation using the AWS console
+Enter the access key of the newly created user:
+? accessKeyId:  # YOUR_ACCESS_KEY_ID
+? secretAccessKey:  # YOUR_SECRET_ACCESS_KEY
+This would update/create the AWS Profile in your local machine
+? Profile Name:  # (default)
+
+Successfully set up the new user.
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;3.Amplify プロジェクトを作成する&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -130,7 +164,15 @@
       <pubDate>Fri, 21 Jan 2022 12:15:55 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/amplify-setup-s3-and-operation/</guid>
-      <description>準備 1.amplify add storageコマンドで、S3 を追加する amplify add storage ? Please select from one of the below mentioned services (Use arrow keys) ❯ Content (Images, audio, video, etc.) NoSQL Database 2.amplify pushコマンドで作成した S3 を AWS にデプロイ</description>
+      <description>&lt;h2 id=&#34;準備&#34;&gt;準備&lt;/h2&gt;
+&lt;p&gt;1.&lt;code&gt;amplify add storage&lt;/code&gt;コマンドで、S3 を追加する&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;amplify add storage
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;? Please select from one of the below mentioned services (Use arrow keys)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;❯ Content (Images, audio, video, etc.)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  NoSQL Database
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;2.&lt;code&gt;amplify push&lt;/code&gt;コマンドで作成した S3 を AWS にデプロイし、&lt;br /&gt;
+　 AWS の&lt;code&gt;S3&lt;/code&gt;サービスへ反映する&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -139,7 +181,19 @@
       <pubDate>Thu, 20 Jan 2022 19:58:17 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/amplify-call-graphql/</guid>
-      <description>準備 1.amplify add apiコマンドで、GraphQL API を追加する amplify add api ? Please select from one of the below mentioned services: &amp;gt; GraphQL ? Here is the GraphQL API that we will create. Select a setting to edit or continue: &amp;gt; Continue ? Choose a schema template: &amp;gt; Single object with fields</description>
+      <description>&lt;h2 id=&#34;準備&#34;&gt;準備&lt;/h2&gt;
+&lt;p&gt;1.&lt;code&gt;amplify add api&lt;/code&gt;コマンドで、GraphQL API を追加する&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;amplify add api
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;? Please select from one of the below mentioned services:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &amp;gt; GraphQL
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;? Here is the GraphQL API that we will create. Select a setting to edit or continue:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &amp;gt; Continue
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;? Choose a schema template:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &amp;gt; Single object with fields (e.g., “Todo” with ID, name, description)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;? Do you want to edit the schema now?
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &amp;gt; Yes
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;2.&lt;code&gt;amplify/backend/api/myapi/schema.graphql&lt;/code&gt;を編集する&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -148,7 +202,15 @@
       <pubDate>Thu, 20 Jan 2022 19:05:44 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/amplify-call-gateway/</guid>
-      <description>準備 1.amplify add apiコマンドで、Rest API を追加する amplify add api ? Please select from one of the below mentioned services GraphQL ❯ REST 2.amplify pushコマンドで作成した Rest API を AWS にデプロイし、 AWS のAPI G</description>
+      <description>&lt;h2 id=&#34;準備&#34;&gt;準備&lt;/h2&gt;
+&lt;p&gt;1.&lt;code&gt;amplify add api&lt;/code&gt;コマンドで、Rest API を追加する&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;amplify add api
+
+? Please select from one of the below mentioned services
+  GraphQL
+❯ REST
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;2.&lt;code&gt;amplify push&lt;/code&gt;コマンドで作成した Rest API を AWS にデプロイし、&lt;br /&gt;
+　 AWS の&lt;code&gt;API Gateway&lt;/code&gt;サービスへ反映する&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -157,7 +219,15 @@
       <pubDate>Thu, 20 Jan 2022 16:31:14 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/create-authutil-on-amplify/</guid>
-      <description>前提 1.amplify add authコマンドで認証サービスを作成する amplify add auth ? Do you want to use the default authentication and security configuration? Default configuration ? How do you want users to be able to sign in? Username ? Do you want to configure advanced settings? No, I am done. 2.amplify pus</description>
+      <description>&lt;h2 id=&#34;前提&#34;&gt;前提&lt;/h2&gt;
+&lt;p&gt;1.&lt;code&gt;amplify add auth&lt;/code&gt;コマンドで認証サービスを作成する&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;amplify add auth
+
+? Do you want to use the default authentication and security configuration? Default configuration
+? How do you want users to be able to sign in? Username
+? Do you want to configure advanced settings?  No, I am done.
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;2.&lt;code&gt;amplify push&lt;/code&gt;コマンドで作成した認証サービスを AWS にデプロイし、&lt;br /&gt;
+　 AWS の&lt;code&gt;Cognito&lt;/code&gt;サービスへ反映する&lt;/p&gt;</description>
     </item>
     
   </channel>

@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/format/</link>
     <description>Recent content in Format on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Tue, 04 Apr 2023 18:23:36 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/format/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,31 @@
       <pubDate>Tue, 04 Apr 2023 18:23:36 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-source-code-format/</guid>
-      <description>VSCode の環境構築 今回に関しては設定は詳しく説明しません、やり方のみ詳しく説明させていただきます。 下記リンクを開いて、自分の PC にダウンロードする GitHub</description>
+      <description>&lt;h2 id=&#34;vscode-の環境構築&#34;&gt;VSCode の環境構築&lt;/h2&gt;
+&lt;p&gt;今回に関しては設定は詳しく説明しません、やり方のみ詳しく説明させていただきます。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;下記リンクを開いて、自分の PC にダウンロードする&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;a href=&#34;https://github.com/RyuSeiri/Salesforce-Source-Format&#34; target=&#34;_blank&#34;&gt;
+  &lt;div class=&#34;link-card&#34;&gt;
+    &lt;div class=&#34;link-card-title&#34;&gt;GitHub - RyuSeiri/Salesforce-Source-Format: Salesforceソースコードのフォーマット設定 · GitHub&lt;/div&gt;
+    &lt;div class=&#34;link-card-hostname&#34;&gt;
+      
+      &lt;div class=&#34;link-card-hostname-img&#34;&gt;
+        &lt;img alt=&#34;icon&#34; src=&#34;https://github.githubassets.com/favicons/favicon.svg&#34;&gt;
+      &lt;/div&gt;
+      
+      &lt;span&gt;github.com&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/a&gt;
+
+&lt;ul&gt;
+&lt;li&gt;VSCode を開いて、&lt;code&gt;Crl + Shift + P&lt;/code&gt;キー打つ、&lt;code&gt;create Project with Manifest&lt;/code&gt;を選択し、新しいプロジェクトを作成&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/5e90b2f6-021f-9d01-30c0-06612331bb9d.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/5e90b2f6-021f-9d01-30c0-06612331bb9d.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     
   </channel>

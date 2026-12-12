@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/omni-chanel/</link>
     <description>Recent content in Omni Chanel on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Sat, 18 Apr 2026 19:01:37 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/omni-chanel/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Sat, 18 Apr 2026 19:01:37 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-service-cloud-omni-chanel-introduction/</guid>
-      <description>Service Cloud オムニチャネル対応完全ガイド：顧客体験を最大化する設計と運用 顧客との接点が多様化する現代において、メール、電話、チャット、SNSなど複数</description>
+      <description>&lt;h2 id=&#34;service-cloud-オムニチャネル対応完全ガイド顧客体験を最大化する設計と運用&#34;&gt;Service Cloud オムニチャネル対応完全ガイド：顧客体験を最大化する設計と運用&lt;/h2&gt;
+&lt;p&gt;顧客との接点が多様化する現代において、メール、電話、チャット、SNSなど複数チャネルを横断したサポートは当たり前になっています。しかし、チャネルを増やすだけでは顧客満足度は向上しません。むしろ設計を誤ると、対応漏れや二重対応が発生し、現場の負担は増大します。&lt;/p&gt;</description>
     </item>
     
   </channel>

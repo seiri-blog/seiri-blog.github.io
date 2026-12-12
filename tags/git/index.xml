@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>git on Seiri Tech Blog</title>
+    <title>Git on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/git/</link>
-    <description>Recent content in git on Seiri Tech Blog</description>
+    <description>Recent content in Git on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Thu, 28 Sep 2023 09:49:57 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/git/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Thu, 28 Sep 2023 09:49:57 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/how-to-make-gitignore/</guid>
-      <description>.gitignore 説明 .gitignoreファイルは、Git リポジトリ内で管理されないファイルやディレクトリを指定するための設定ファイルです。このファイルに</description>
+      <description>&lt;h2 id=&#34;gitignore-説明&#34;&gt;.gitignore 説明&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;.gitignore&lt;/code&gt;ファイルは、Git リポジトリ内で管理されないファイルやディレクトリを指定するための設定ファイルです。このファイルにリストされたファイルやディレクトリは、Git のバージョン管理から除外されます。&lt;code&gt;.gitignore&lt;/code&gt;ファイルを使用することで、不要なファイルやディレクトリがリポジトリに含まれないようにすることができ、Git 操作をより効果的に管理できます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +25,41 @@
       <pubDate>Sat, 25 Mar 2023 16:46:55 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/how-to-setup-github-profile/</guid>
-      <description>GitHub プロファイルを作成するには、以下の手順を実行します。 GitHub にログインし、右上のアイコンをクリックして、ドロップダウンメニューを表示します。 Your p</description>
+      <description>&lt;h2 id=&#34;github-プロファイルを作成するには以下の手順を実行します&#34;&gt;GitHub プロファイルを作成するには、以下の手順を実行します。&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;GitHub にログインし、右上のアイコンをクリックして、ドロップダウンメニューを表示します。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/a2eceb82-542a-1505-fac9-5fbc713f05d1.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/a2eceb82-542a-1505-fac9-5fbc713f05d1.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;Your profile&lt;/code&gt;をクリックして、プロフィールページに移動します。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/5dda3cff-c4eb-dc14-1659-98f56c55a38f.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/5dda3cff-c4eb-dc14-1659-98f56c55a38f.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;Edit profile&lt;/code&gt;をクリックして、プロフィールを編集します。ここで、プロフィール画像、名前、所属、自己紹介などを編集することができます。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/65efbf79-e1e8-b61e-b94b-05d400d6af33.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/65efbf79-e1e8-b61e-b94b-05d400d6af33.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/04a62370-749d-c172-4ea6-b1b96b0feb7e.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/04a62370-749d-c172-4ea6-b1b96b0feb7e.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;Profile README&lt;/code&gt;を追加するには、新しいリポジトリを作成します。リポジトリ名は&lt;code&gt;\&amp;lt;username&amp;gt;/\&amp;lt;username&amp;gt;&lt;/code&gt;としてください。例えば、あなたのユーザー名が&lt;code&gt;RyuSeiri&lt;/code&gt;の場合、リポジトリ名は&lt;code&gt;RyuSeiri/RyuSeiri&lt;/code&gt;となります。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/f955cc20-0bca-fdf7-7679-2f7ce0a29d9e.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/f955cc20-0bca-fdf7-7679-2f7ce0a29d9e.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;Create README&lt;/code&gt;をクリックして、README ファイルを作成します。&lt;code&gt;README.MD&lt;/code&gt; ファイルには、プロフィールの詳細を記述できます。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/2e50a1bd-57f6-68dc-a05d-9af356029fe2.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/2e50a1bd-57f6-68dc-a05d-9af356029fe2.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;リポジトリを公開すると、プロフィールページに &lt;code&gt;README.MD&lt;/code&gt; が表示されます。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/9176c06d-5080-7393-c9ae-0d6318487707.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/9176c06d-5080-7393-c9ae-0d6318487707.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     
     <item>
@@ -31,7 +68,11 @@
       <pubDate>Thu, 09 Feb 2023 10:19:33 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/how-easy-to-use-github/</guid>
-      <description>Github とは GitHub は、ソフトウェア開発用のバージョン管理と協力サービスを提供する Web ベースのプラットフォームです。開発者はコードを保存し管理し、変更を追</description>
+      <description>&lt;h2 id=&#34;github-とは&#34;&gt;Github とは&lt;/h2&gt;
+&lt;p&gt;GitHub は、ソフトウェア開発用のバージョン管理と協力サービスを提供する Web ベースのプラットフォームです。開発者はコードを保存し管理し、変更を追跡し、他のチームメンバーとのプロジェクトに参加することができます。&lt;br /&gt;
+GitHub はバグトラッキング、機能リクエスト、プロジェクト管理、Wiki などの他の機能も提供しており、開発者がプロジェクトをより管理するのに役立ちます。&lt;br /&gt;
+コアの機能に加えて、GitHub はオープンソースソフトウェア開発のハブとしても使用されており、開発者は多種多様なオープンソースプロジェクトに貢献し共有することができます。&lt;br /&gt;
+全体として、GitHub はソフトウェア開発と協力のための人気のあるプラットフォームであり、世界中のあらゆる規模の開発者や組織が使用しています。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -40,7 +81,9 @@
       <pubDate>Thu, 29 Dec 2022 19:36:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/git-config-core-ignorecase/</guid>
-      <description>Git でのファイル名の大文字・小文字区別の説明 Git はファイル名の大文字・小文字を区別します。 例えば、「hello.txt」と「Hello.txt」</description>
+      <description>&lt;h2 id=&#34;git-でのファイル名の大文字小文字区別の説明&#34;&gt;Git でのファイル名の大文字・小文字区別の説明&lt;/h2&gt;
+&lt;p&gt;Git はファイル名の大文字・小文字を区別します。&lt;/p&gt;
+&lt;p&gt;例えば、「hello.txt」と「Hello.txt」は Git 上では別のファイルとして扱われます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -49,7 +92,69 @@
       <pubDate>Thu, 29 Dec 2022 19:36:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/git-advanced-operation-part1/</guid>
-      <description>Git の上級操作方法 Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。 マージ: master ブランチから最新のソースを取得し、ne</description>
+      <description>&lt;h2 id=&#34;git-の上級操作方法&#34;&gt;Git の上級操作方法&lt;/h2&gt;
+&lt;p&gt;Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。&lt;/p&gt;
+&lt;h3 id=&#34;マージ&#34;&gt;マージ:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;master ブランチから最新のソースを取得し、new_feature ブランチに切り替えて、master ブランチのソースを new_feature ブランチにマージ&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# masterブランチから最新のソースから取得
+$ git pull origin master
+
+# new_featureブランチに切り替え
+$ git checkout new_feature
+
+# new_featureブランチでの作業を行う
+# ...
+
+# masterブランチをnew_featureブランチにマージ
+$ git merge master
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;リモートリポジトリの管理&#34;&gt;リモートリポジトリの管理:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;リモートリポジトリとのやり取りを行うことで、チームでの作業やバックアップを行うことができます。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# リモートリポジトリを追加
+$ git remote add origin https://github.com/username/repo.git
+
+# リモートリポジトリにプッシュ
+$ git push origin master
+
+# リモートリポジトリからプル
+$ git pull origin master
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;コミットの履歴の修正&#34;&gt;コミットの履歴の修正:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;git rebase や git revert を使って、コミットの履歴を修正することができます。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# コミット履歴を編集
+$ git rebase -i HEAD~3
+
+#選択したコミットを取り消す
+$ git revert [commit hash]
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;ファイルの差分の解析&#34;&gt;ファイルの差分の解析:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;git diff を使って、ファイルの差分を解析することができます。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# ファイルの差分を確認
+$ git diff path/to/file.txt
+
+# 2つのコミット間の差分を確認
+$ git diff [commit hash1] [commit hash2]
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;git-stash&#34;&gt;git stash:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;作業中の変更を一時的に保存し、別のブランチに切り替えることができます。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;#ステージングエリアからの変更を保存
+$ git stash save &amp;#34;my changes&amp;#34;
+
+#スタッシュから変更を適用
+$ git stash apply stash@{0}
+
+#スタッシュを削除
+$ git stash drop stash@{0}
+&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;関連記事&#34;&gt;関連記事&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://seiri-blog.github.io/posts/git-config-core-ignorecase/&#34;&gt;【Git】ファイル名大文字&amp;amp;小文字を区別する方法&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     
     <item>
@@ -58,7 +163,84 @@
       <pubDate>Thu, 29 Dec 2022 19:36:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/git-advanced-operation-part2/</guid>
-      <description>Git の上級操作方法 Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。 タグの操作: タグを作成、削除、移動する方法。 # タ</description>
+      <description>&lt;h2 id=&#34;git-の上級操作方法&#34;&gt;Git の上級操作方法&lt;/h2&gt;
+&lt;p&gt;Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。&lt;/p&gt;
+&lt;h3 id=&#34;タグの操作&#34;&gt;タグの操作:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;タグを作成、削除、移動する方法。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# タグの作成
+$ git tag &amp;lt;tag_name&amp;gt;
+
+# タグの削除
+$ git tag -d &amp;lt;tag_name&amp;gt;
+
+# タグの移動
+$ git tag &amp;lt;new_tag_name&amp;gt; &amp;lt;old_tag_name&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;bisect-の操作&#34;&gt;bisect の操作:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;バグを見つけるために、コミット履歴を二分探索する方法&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# bisectを開始するコマンド
+$ git bisect start
+
+# 不具合があるコミットを指定
+$ git bisect bad
+
+# 不具合がないコミットを指定
+$ git bisect good &amp;lt;commit_id&amp;gt;
+
+# bisectisectによって判断したいテストスクリプトを実行するコマンド
+$ git bisect run &amp;lt;script&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;ログの操作&#34;&gt;ログの操作:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;ログ表示とログ表示形を指定する方法&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# コミットの履歴を表示
+$ git log
+
+# コミットの差分も表示
+$ git log -p
+
+# コミットの差分の統計も表示
+$ git log --stat
+
+# コミットの一覧を1行で表示
+$ git log --oneline
+
+# コミットのグラフを表示
+$ git log --graph
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;コミットの修正&#34;&gt;コミットの修正:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;直前のコミットを修正する方法&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# 直前のコミットに変更を加える
+$ git commit --amend
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;reset-の操作&#34;&gt;reset の操作:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;指定されたコミットに戻す方法&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# インデックスを前のコミットに戻す
+$ git reset
+
+# 作業ツリーも前のコミットに戻す
+$ git reset --hard
+
+# 指定したコミットに戻す
+$ git reset &amp;lt;commit_id&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;履歴の検索&#34;&gt;履歴の検索:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;ファイルを修正した人と Commit を探す方法&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# ファイルの各行が誰によって編集されたかを表示
+$ git blame &amp;lt;file&amp;gt;
+
+# 作業ツリー内から指定したパターンに一致する行を検索
+$ git grep &amp;lt;pattern&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;関連記事&#34;&gt;関連記事&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://seiri-blog.github.io/posts/git-advanced-operation-part1/&#34;&gt;【Git】上級操作方法(その１)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     
     <item>
@@ -67,7 +249,10 @@
       <pubDate>Thu, 29 Dec 2022 19:36:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/git-advanced-operation-part3/</guid>
-      <description>Git の上級操作方法 Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。 git cherry-pick: git cherry-pick コマンドは、特定のコミットを別のブランチ</description>
+      <description>&lt;h2 id=&#34;git-の上級操作方法&#34;&gt;Git の上級操作方法&lt;/h2&gt;
+&lt;p&gt;Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。&lt;/p&gt;
+&lt;h3 id=&#34;git-cherry-pick&#34;&gt;git cherry-pick:&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;git cherry-pick&lt;/code&gt; コマンドは、特定のコミットを別のブランチに適用するために使用します。これにより、複数のコミットを一度に適用することができます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -76,7 +261,12 @@
       <pubDate>Thu, 29 Dec 2022 19:36:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/git-operation/</guid>
-      <description>Git の用途と関連製品の紹介 Git はオープンソースの分散型バージョン管理システムです。 開発者が複数人で協力してソフトウェアを開発するために使用されま</description>
+      <description>&lt;h2 id=&#34;git-の用途と関連製品の紹介&#34;&gt;Git の用途と関連製品の紹介&lt;/h2&gt;
+&lt;p&gt;Git はオープンソースの分散型バージョン管理システムです。&lt;br /&gt;
+開発者が複数人で協力してソフトウェアを開発するために使用されます。&lt;br /&gt;
+Git は 2005 年に Linus Torvalds によって開発され、現在では世界中で広く使用されています。&lt;br /&gt;
+Git は開発者だけでなく、デザイナーや文筆者など幅広い分野で使用されており、ソフトウェア開発以外でも幅広い利用が可能です。&lt;br /&gt;
+Git は複数人での作業を効率的にするために、以下のような機能を提供します。&lt;/p&gt;</description>
     </item>
     
   </channel>

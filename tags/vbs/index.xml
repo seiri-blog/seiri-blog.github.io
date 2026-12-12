@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>vbs on Seiri Tech Blog</title>
+    <title>Vbs on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/vbs/</link>
-    <description>Recent content in vbs on Seiri Tech Blog</description>
+    <description>Recent content in Vbs on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Fri, 26 Apr 2024 10:15:30 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/vbs/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,14 @@
       <pubDate>Fri, 26 Apr 2024 10:15:30 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/unlock-screen-vbs-script/</guid>
-      <description>前提条件 Windows システム VBS スクリプトの実行権限があります 概要 Window システムスクリーンをロックしないには、Mouse イベントまたはキーボードを動作する必</description>
+      <description>&lt;h2 id=&#34;前提条件&#34;&gt;前提条件&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Windows システム&lt;/li&gt;
+&lt;li&gt;VBS スクリプトの実行権限があります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;概要&#34;&gt;概要&lt;/h2&gt;
+&lt;p&gt;Window システムスクリーンをロックしないには、Mouse イベントまたはキーボードを動作する必要があります。&lt;br /&gt;
+今回紹介したいのは上記の原理で、Mouse を自動的に移動させて、スクリーンをロックしない VBS スクリプトです。&lt;/p&gt;</description>
     </item>
     
   </channel>

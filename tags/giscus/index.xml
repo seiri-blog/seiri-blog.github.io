@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>giscus on Seiri Tech Blog</title>
+    <title>Giscus on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/giscus/</link>
-    <description>Recent content in giscus on Seiri Tech Blog</description>
+    <description>Recent content in Giscus on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Tue, 13 Jan 2026 11:51:59 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/giscus/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,9 @@
       <pubDate>Tue, 13 Jan 2026 11:51:59 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/how-to-use-giscus/</guid>
-      <description>giscusの使い方を徹底解説：GitHub連携で作るモダンなコメント機能 ブログやドキュメントサイトを運営していると、「読者とどうやってコミ</description>
+      <description>&lt;h2 id=&#34;giscusの使い方を徹底解説github連携で作るモダンなコメント機能&#34;&gt;giscusの使い方を徹底解説：GitHub連携で作るモダンなコメント機能&lt;/h2&gt;
+&lt;p&gt;ブログやドキュメントサイトを運営していると、「読者とどうやってコミュニケーションを取るか」は大きな課題になります。従来はDisqusなどの外部コメントサービスが定番でしたが、広告表示やトラッキング、デザインの不統一が気になる人も多いはず。そこで注目されているのが &lt;strong&gt;giscus&lt;/strong&gt; です。&lt;br /&gt;
+giscusは、GitHub Discussionsをバックエンドにした、オープンソースで軽量なコメントシステム。この記事では、giscusの特徴から導入手順、実運用のコツまでを分かりやすく解説します。&lt;/p&gt;</description>
     </item>
     
   </channel>

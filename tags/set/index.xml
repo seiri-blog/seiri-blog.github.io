@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>set on Seiri Tech Blog</title>
+    <title>Set on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/set/</link>
-    <description>Recent content in set on Seiri Tech Blog</description>
+    <description>Recent content in Set on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Tue, 13 Jan 2026 12:05:13 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/set/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,9 @@
       <pubDate>Tue, 13 Jan 2026 12:05:13 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-diff-dict-set/</guid>
-      <description>Python の dict と set の違いを徹底解説【初心者でもわかる】 Python を学び始めると、必ず出てくるデータ構造が dict（辞書） と set（集合） です。どちらも「重複</description>
+      <description>&lt;h2 id=&#34;python-の-dict-と-set-の違いを徹底解説初心者でもわかる&#34;&gt;Python の dict と set の違いを徹底解説【初心者でもわかる】&lt;/h2&gt;
+&lt;p&gt;Python を学び始めると、必ず出てくるデータ構造が &lt;strong&gt;dict（辞書）&lt;/strong&gt; と &lt;strong&gt;set（集合）&lt;/strong&gt; です。どちらも「重複しないデータを扱える」「高速に検索できる」といった共通点がありますが、役割と使いどころはまったく異なります。&lt;br /&gt;
+この記事では、dict と set の違いを&lt;strong&gt;構造・使い方・具体例&lt;/strong&gt;の 3 点から解説します。&lt;/p&gt;</description>
     </item>
     
   </channel>

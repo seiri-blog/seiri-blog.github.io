@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/groupbutton/</link>
     <description>Recent content in GroupButton on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Mon, 19 Jul 2021 19:28:25 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/groupbutton/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Mon, 19 Jul 2021 19:28:25 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/create-lwc-groupbutton-component-self/</guid>
-      <description>1.目的 LWC でのループ回す方法は&amp;lt;template for:eatch={items} for:item=&amp;quot;item&amp;quot; for:index=&amp;quot;idx&amp;quot;&amp;gt;ですが、但しタグ中には&amp;</description>
+      <description>&lt;h2 id=&#34;1目的&#34;&gt;1.目的&lt;/h2&gt;
+&lt;p&gt;LWC でのループ回す方法は&lt;code&gt;&amp;lt;template for:eatch={items} for:item=&amp;quot;item&amp;quot; for:index=&amp;quot;idx&amp;quot;&amp;gt;&lt;/code&gt;ですが、但しタグ中には&lt;code&gt;&amp;lt;template if:true&amp;gt;&lt;/code&gt;でインデックスを判断できないため、今回&lt;code&gt;&amp;lt;template for:eatch={items} for:item=&amp;quot;item&amp;quot; for:index=&amp;quot;idx&amp;quot;&amp;gt;&lt;/code&gt;でループ回す中にインデックスを判断する方法を紹介しようと思います。&lt;/p&gt;</description>
     </item>
     
   </channel>

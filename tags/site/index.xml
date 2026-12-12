@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>site on Seiri Tech Blog</title>
+    <title>Site on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/site/</link>
-    <description>Recent content in site on Seiri Tech Blog</description>
+    <description>Recent content in Site on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Mon, 17 Apr 2023 12:53:09 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/site/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,36 @@
       <pubDate>Mon, 17 Apr 2023 12:53:09 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/create-hugo-site/</guid>
-      <description>環境構築 今回は Win11 システムでの環境構築方法を説明致します。 下記 URL で hugo をダウロードする https://github.com/gohugoio/hugo/releases/download/v0.111.3/hugo_extended_0.111.3_windows-amd64.zip ※上記ダウンロードできない場合直接 https://github.com/gohugoio/hugo/releases にアクセスして、Wi</description>
+      <description>&lt;h2 id=&#34;環境構築&#34;&gt;環境構築&lt;/h2&gt;
+&lt;p&gt;今回は Win11 システムでの環境構築方法を説明致します。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;下記 URL で hugo をダウロードする&lt;br /&gt;
+&lt;a href=&#34;https://github.com/gohugoio/hugo/releases/download/v0.111.3/hugo_extended_0.111.3_windows-amd64.zip&#34;&gt;https://github.com/gohugoio/hugo/releases/download/v0.111.3/hugo_extended_0.111.3_windows-amd64.zip&lt;/a&gt;&lt;br /&gt;
+※上記ダウンロードできない場合直接 &lt;a href=&#34;https://github.com/gohugoio/hugo/releases&#34;&gt;https://github.com/gohugoio/hugo/releases&lt;/a&gt; にアクセスして、Windows のバージョンをダウンロードしてくだい。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ダウンロードしたファイルを解凍する&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;C&lt;/code&gt;ドライブに &lt;code&gt;c:/hugo/bin&lt;/code&gt; フォルダを作成する&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;解凍したファイルに &lt;code&gt;hugo.exe&lt;/code&gt; を &lt;code&gt;c:/hugo/bin&lt;/code&gt; に移動する&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/fa606ea9-3bdc-40d5-5c79-8ffe1d3b0afd.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/fa606ea9-3bdc-40d5-5c79-8ffe1d3b0afd.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;システム環境変数設定を開いて、Path に&lt;code&gt;c:/hugo/bin&lt;/code&gt;を追加して保存する&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/205112d6-f4ab-2111-bc46-3d29526ce201.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/205112d6-f4ab-2111-bc46-3d29526ce201.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;最後は &lt;code&gt;cmd&lt;/code&gt;を起動してい&lt;code&gt;hugo version&lt;/code&gt;を実行する&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/31c483b8-81e1-69f3-ac2e-4533e13e8e5e.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/31c483b8-81e1-69f3-ac2e-4533e13e8e5e.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     
   </channel>

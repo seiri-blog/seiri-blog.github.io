@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>mac on Seiri Tech Blog</title>
+    <title>Mac on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/mac/</link>
-    <description>Recent content in mac on Seiri Tech Blog</description>
+    <description>Recent content in Mac on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Thu, 19 Dec 2024 11:04:22 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/mac/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,9 @@
       <pubDate>Thu, 19 Dec 2024 11:04:22 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/mac-delete-dot-ds_store/</guid>
-      <description>.DS_Store ファイルとは？ macOS の Finder（ファイル管理アプリ）がフォルダ内の設定情報を保存するために作成する隠しファイルです。「DS」は「Deskt</description>
+      <description>&lt;h2 id=&#34;ds_store-ファイルとは&#34;&gt;.DS_Store ファイルとは？&lt;/h2&gt;
+&lt;p&gt;macOS の Finder（ファイル管理アプリ）がフォルダ内の設定情報を保存するために作成する隠しファイルです。「DS」は「Desktop Services」の略とされています。&lt;br /&gt;
+macOS を使っていると、.DS_Store ファイルという隠しファイルが各フォルダに自動的に作成されているのに気づくことがあります。このファイルは Finder のメタデータ（アイコンの位置や表示モードなど）を保存するためのものですが、Windows や Linux とファイルを共有するときには不要で、時には煩わしい存在となることもあります。本記事では、この .DS_Store ファイルを一括削除する方法を詳しく説明します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +26,8 @@
       <pubDate>Wed, 18 Dec 2024 18:10:10 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/mac-uninstall-microsoft-office/</guid>
-      <description>Mac で Office ソフトウェアをアンインストールする方法 Microsoft Office は多くの人にとって必要不可欠なツールですが、不要になった場合や新しいバージョンに移行したい場</description>
+      <description>&lt;h2 id=&#34;mac-で-office-ソフトウェアをアンインストールする方法&#34;&gt;Mac で Office ソフトウェアをアンインストールする方法&lt;/h2&gt;
+&lt;p&gt;Microsoft Office は多くの人にとって必要不可欠なツールですが、不要になった場合や新しいバージョンに移行したい場合には、アンインストールが必要になることがあります。以下では、Mac で Microsoft Office を完全にアンインストールする手順を詳しく説明します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -31,7 +36,8 @@
       <pubDate>Tue, 25 Jun 2024 09:12:40 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/mac-copy-file-to-ntfs-disk/</guid>
-      <description>目的 NTFS フォーマットのディスクにファイルを書き込む必要があるけれども、デフォルトでは Mac が NTFS ディスクを読み取り専用として Mac で NTFS ディスクにファイル</description>
+      <description>&lt;h2 id=&#34;目的&#34;&gt;目的&lt;/h2&gt;
+&lt;p&gt;NTFS フォーマットのディスクにファイルを書き込む必要があるけれども、デフォルトでは Mac が NTFS ディスクを読み取り専用として Mac で NTFS ディスクにファイルをコピーする方法（無料ソフトウェア編）するため、困った経験はありませんか？この記事では、無料で利用できるソフトウェアを使って、Mac から NTFS ディスクにファイルを書き込む方法を紹介します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -40,7 +46,8 @@
       <pubDate>Thu, 13 Jun 2024 20:15:39 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/how-mac-to-install-home-brew/</guid>
-      <description>MacにHomebrewをインストールする方法 Homebrew（ホームブリュー）は、Mac OS向けのパッケージ管理システムで、ターミナルから</description>
+      <description>&lt;h2 id=&#34;macにhomebrewをインストールする方法&#34;&gt;MacにHomebrewをインストールする方法&lt;/h2&gt;
+&lt;p&gt;Homebrew（ホームブリュー）は、Mac OS向けのパッケージ管理システムで、ターミナルから簡単にさまざまなソフトウェアやパッケージをインストールできます。Homebrewをインストールする方法について、以下に手順を説明します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -49,7 +56,8 @@
       <pubDate>Thu, 13 Jun 2024 20:00:54 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/win-and-mac-short-cut-mapping/</guid>
-      <description>Windows と Mac のショートカットキー：知っておくべき基本マッピング パソコンを効率よく使うためには、キーボードショートカットの活用が欠かせません。しかし</description>
+      <description>&lt;h2 id=&#34;windows-と-mac-のショートカットキー知っておくべき基本マッピング&#34;&gt;Windows と Mac のショートカットキー：知っておくべき基本マッピング&lt;/h2&gt;
+&lt;p&gt;パソコンを効率よく使うためには、キーボードショートカットの活用が欠かせません。しかし、WindowsとMacではショートカットキーの組み合わせが異なるため、どちらの環境でも使えるようにするには、それぞれの違いを理解することが重要です。この記事では、WindowsとMacの代表的なショートカットキーの対応表を紹介し、その使い方について解説します。&lt;/p&gt;</description>
     </item>
     
   </channel>

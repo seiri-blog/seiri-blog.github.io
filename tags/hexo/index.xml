@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>hexo on Seiri Tech Blog</title>
+    <title>Hexo on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/hexo/</link>
-    <description>Recent content in hexo on Seiri Tech Blog</description>
+    <description>Recent content in Hexo on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Sat, 25 Mar 2023 17:04:20 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/hexo/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,27 @@
       <pubDate>Sat, 25 Mar 2023 17:04:20 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/hugo-and-hexo-difference/</guid>
-      <description>Hugo と Hexo は、両方とも静的サイトジェネレーターですが、いくつかの違いがあります。 開発言語：Hugo は Go 言語で書かれており、Hexo は JavaScript で書かれて</description>
+      <description>&lt;h2 id=&#34;hugo-と-hexo-は両方とも静的サイトジェネレーターですがいくつかの違いがあります&#34;&gt;Hugo と Hexo は、両方とも静的サイトジェネレーターですが、いくつかの違いがあります。&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;開発言語：&lt;code&gt;Hugo&lt;/code&gt; は &lt;strong&gt;Go&lt;/strong&gt; 言語で書かれており、Hexo は &lt;strong&gt;JavaScript&lt;/strong&gt; で書かれています。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;テンプレートエンジン：&lt;code&gt;Hugo&lt;/code&gt; は &lt;strong&gt;Go&lt;/strong&gt; のテンプレートエンジンを使用していますが、&lt;code&gt;Hexo&lt;/code&gt; は &lt;strong&gt;Swig&lt;/strong&gt; という &lt;strong&gt;JavaScript&lt;/strong&gt; のテンプレートエンジンを使用しています。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;プラグインの数：&lt;code&gt;Hexo&lt;/code&gt; は多くのプラグインがあり、&lt;strong&gt;機能の追加や拡張&lt;/strong&gt;が容易です。一方、&lt;code&gt;Hugo&lt;/code&gt; にも多数のプラグインがありますが、&lt;code&gt;Hexo&lt;/code&gt; ほど多くはありません。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;パフォーマンス：&lt;code&gt;Hugo&lt;/code&gt; は&lt;strong&gt;非常に高速&lt;/strong&gt;で、大規模なサイトでもスムーズに動作します。&lt;code&gt;Hexo&lt;/code&gt; も高速ですが、&lt;code&gt;Hugo&lt;/code&gt; ほど高速ではありません。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;コミュニティの規模：&lt;code&gt;Hexo&lt;/code&gt; の&lt;strong&gt;コミュニティは非常に活発&lt;/strong&gt;で、&lt;strong&gt;質問やサポートが豊富&lt;/strong&gt;にあります。&lt;code&gt;Hugo&lt;/code&gt; のコミュニティも活発ですが、&lt;code&gt;Hexo&lt;/code&gt; ほどではありません。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;どちらが優れているかは、使用目的や個人の好みによって異なります。&lt;code&gt;Hugo&lt;/code&gt; は&lt;strong&gt;高速でパフォーマンスが高い&lt;/strong&gt;ため、&lt;strong&gt;大規模なサイト&lt;/strong&gt;を構築する場合に適しています。一方、&lt;code&gt;Hexo&lt;/code&gt; は &lt;strong&gt;JavaScript&lt;/strong&gt; で書かれているため、&lt;strong&gt;フロントエンド&lt;/strong&gt;開発者にとって親しみやすく、&lt;strong&gt;豊富なプラグイン&lt;/strong&gt;があるため、&lt;strong&gt;開発の拡張性が高い&lt;/strong&gt;です。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     
   </channel>

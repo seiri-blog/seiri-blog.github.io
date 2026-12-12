@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>python on Seiri Tech Blog</title>
+    <title>Python on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/python/</link>
-    <description>Recent content in python on Seiri Tech Blog</description>
+    <description>Recent content in Python on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Tue, 13 Jan 2026 12:08:32 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/python/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,9 @@
       <pubDate>Tue, 13 Jan 2026 12:08:32 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-how-to-use-lambda/</guid>
-      <description>Python の lambda（ラムダ）式の使い方を徹底解説【短く書いて賢く使う】 Python を使っていると、lambda という見慣れないキーワードに出会うことがあ</description>
+      <description>&lt;h2 id=&#34;python-の-lambdaラムダ式の使い方を徹底解説短く書いて賢く使う&#34;&gt;Python の lambda（ラムダ）式の使い方を徹底解説【短く書いて賢く使う】&lt;/h2&gt;
+&lt;p&gt;Python を使っていると、&lt;code&gt;lambda&lt;/code&gt; という見慣れないキーワードに出会うことがあります。&lt;br /&gt;
+「無名関数って何？」「普通の def と何が違うの？」と感じた人も多いはずです。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,25 +26,9 @@
       <pubDate>Tue, 13 Jan 2026 12:05:13 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-diff-dict-set/</guid>
-      <description>Python の dict と set の違いを徹底解説【初心者でもわかる】 Python を学び始めると、必ず出てくるデータ構造が dict（辞書） と set（集合） です。どちらも「重複</description>
-    </item>
-    
-    <item>
-      <title>Pythonデータスパイダー（Webスクレイピング）上級ガイド</title>
-      <link>https://seiri-blog.github.io/posts/python-data-spider-advanced/</link>
-      <pubDate>Thu, 04 Jul 2024 17:53:03 +0900</pubDate>
-      
-      <guid>https://seiri-blog.github.io/posts/python-data-spider-advanced/</guid>
-      <description>ウェブスクレイピングは、基本的な技術を習得した後に、より高度な手法を学ぶことで、さらに強力で効率的なデータ収集が可能になります。このガイドで</description>
-    </item>
-    
-    <item>
-      <title>Pythonデータスパイダー（Webスクレイピング）中級ガイド</title>
-      <link>https://seiri-blog.github.io/posts/python-data-spider-intermediate/</link>
-      <pubDate>Thu, 04 Jul 2024 17:53:03 +0900</pubDate>
-      
-      <guid>https://seiri-blog.github.io/posts/python-data-spider-intermediate/</guid>
-      <description>ウェブスクレイピングは、データ収集の強力な手法として広く利用されています。初心者向けの基礎を押さえた後、より高度な技術を使って効率的にデータ</description>
+      <description>&lt;h2 id=&#34;python-の-dict-と-set-の違いを徹底解説初心者でもわかる&#34;&gt;Python の dict と set の違いを徹底解説【初心者でもわかる】&lt;/h2&gt;
+&lt;p&gt;Python を学び始めると、必ず出てくるデータ構造が &lt;strong&gt;dict（辞書）&lt;/strong&gt; と &lt;strong&gt;set（集合）&lt;/strong&gt; です。どちらも「重複しないデータを扱える」「高速に検索できる」といった共通点がありますが、役割と使いどころはまったく異なります。&lt;br /&gt;
+この記事では、dict と set の違いを&lt;strong&gt;構造・使い方・具体例&lt;/strong&gt;の 3 点から解説します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -49,7 +37,25 @@
       <pubDate>Thu, 04 Jul 2024 17:53:03 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-data-spider-beginner/</guid>
-      <description>ウェブスクレイピングは、ウェブサイトからデータを自動的に抽出する技術であり、データ分析、研究、マーケティング、競合分析など様々な分野で活用さ</description>
+      <description>&lt;p&gt;ウェブスクレイピングは、ウェブサイトからデータを自動的に抽出する技術であり、データ分析、研究、マーケティング、競合分析など様々な分野で活用されています。Python は、そのシンプルさと強力なライブラリの豊富さから、ウェブスクレイピングに最適なプログラミング言語とされています。本ブログでは、Python でウェブスクレイピングを行うための基本的な手法とツールについて紹介します。&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Pythonデータスパイダー（Webスクレイピング）上級ガイド</title>
+      <link>https://seiri-blog.github.io/posts/python-data-spider-advanced/</link>
+      <pubDate>Thu, 04 Jul 2024 17:53:03 +0900</pubDate>
+      
+      <guid>https://seiri-blog.github.io/posts/python-data-spider-advanced/</guid>
+      <description>&lt;p&gt;ウェブスクレイピングは、基本的な技術を習得した後に、より高度な手法を学ぶことで、さらに強力で効率的なデータ収集が可能になります。このガイドでは、Python を使った上級レベルのウェブスクレイピング技術について説明します。&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Pythonデータスパイダー（Webスクレイピング）中級ガイド</title>
+      <link>https://seiri-blog.github.io/posts/python-data-spider-intermediate/</link>
+      <pubDate>Thu, 04 Jul 2024 17:53:03 +0900</pubDate>
+      
+      <guid>https://seiri-blog.github.io/posts/python-data-spider-intermediate/</guid>
+      <description>&lt;p&gt;ウェブスクレイピングは、データ収集の強力な手法として広く利用されています。初心者向けの基礎を押さえた後、より高度な技術を使って効率的にデータを収集・解析することができます。本ガイドでは、Python を使った中級レベルのウェブスクレイピング技術について説明します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -58,7 +64,7 @@
       <pubDate>Fri, 21 Jun 2024 18:24:49 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-download-file/</guid>
-      <description>Python は、様々なタスクを簡単に実行できる強力なプログラミング言語です。ファイルのダウンロードもその一つであり、標準ライブラリやサードパーティライ</description>
+      <description>&lt;p&gt;Python は、様々なタスクを簡単に実行できる強力なプログラミング言語です。ファイルのダウンロードもその一つであり、標準ライブラリやサードパーティライブラリを使用して容易に実現できます。本記事では、Python を使ってファイルをダウンロードするいくつかの方法を紹介し、それぞれのコード例を詳しく解説します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -67,7 +73,8 @@
       <pubDate>Thu, 13 Jun 2024 19:34:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-dataframe/</guid>
-      <description>データフレーム（DataFrame）とは？その基礎から活用方法まで詳しく解説 現代のデータ分析において、データフレーム（DataFrame）は</description>
+      <description>&lt;h2 id=&#34;データフレームdataframeとはその基礎から活用方法まで詳しく解説&#34;&gt;データフレーム（DataFrame）とは？その基礎から活用方法まで詳しく解説&lt;/h2&gt;
+&lt;p&gt;現代のデータ分析において、データフレーム（DataFrame）は非常に重要な役割を果たしています。特に、Python のデータ分析ライブラリである Pandas におけるデータフレームは、その使いやすさと強力な機能で広く利用されています。本記事では、データフレームの基本概念から具体的な活用方法までを詳しく解説します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -76,7 +83,8 @@
       <pubDate>Thu, 13 Jun 2024 19:25:04 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-read-excel/</guid>
-      <description>PythonでExcelファイルを読み取るライブラリ:openpyxl、xlrd、pandas PythonでExcelファイルを操作するため</description>
+      <description>&lt;h2 id=&#34;pythonでexcelファイルを読み取るライブラリopenpyxlxlrdpandas&#34;&gt;PythonでExcelファイルを読み取るライブラリ:openpyxl、xlrd、pandas&lt;/h2&gt;
+&lt;p&gt;PythonでExcelファイルを操作するための代表的なライブラリに&lt;code&gt;openpyxl&lt;/code&gt;、&lt;code&gt;xlrd&lt;/code&gt;、&lt;code&gt;pandas&lt;/code&gt;があります。ここでは、それぞれの特徴と使い方についてわかりやすく説明します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -85,7 +93,8 @@
       <pubDate>Tue, 26 Dec 2023 12:04:33 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-retry-request/</guid>
-      <description>はじめに Python を使用して API リクエストを行う際、アプリケーションの信頼性はネットワークの問題やサーバーエラーによって挑戦されることがあります。本記</description>
+      <description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;
+&lt;p&gt;Python を使用して API リクエストを行う際、アプリケーションの信頼性はネットワークの問題やサーバーエラーによって挑戦されることがあります。本記事では、&lt;code&gt;urllib3&lt;/code&gt; と  &lt;code&gt;requests&lt;/code&gt; ライブラリを組み合わせて、強力な Retry Request Util を作成する方法について掘り下げていきます。リトライメカニズムの重要性とその Python アプリケーションへのスムーズな統合に焦点を当てましょう。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -94,7 +103,8 @@
       <pubDate>Mon, 12 Jun 2023 17:37:23 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-pip-upgrade/</guid>
-      <description>pip アップデータ Python の pip パッケージマネージャを使用して、インストールされているパッケージを最新バージョンにアップデートする方法はいくつかあります</description>
+      <description>&lt;h2 id=&#34;pip-アップデータ&#34;&gt;pip アップデータ&lt;/h2&gt;
+&lt;p&gt;Python の pip パッケージマネージャを使用して、インストールされているパッケージを最新バージョンにアップデートする方法はいくつかあります。以下にいくつかの方法を説明します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -103,7 +113,38 @@
       <pubDate>Tue, 18 Jan 2022 19:21:37 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-corona-patient-info-in-japanese/</guid>
-      <description>環境 Win10 python 3.8.10 ・requests==2.25.1 ・pandas==1.3.1 実装 import requests as rq import pandas as pd url = &amp;#39;https://covid19-japan-web-api.vercel.app/api/v1/positives?prefecture={0}&amp;#39; prefectures = [&amp;#39;北海道&amp;#39;,&amp;#39</description>
+      <description>&lt;h2 id=&#34;環境&#34;&gt;環境&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;Win10&lt;/code&gt;&lt;br /&gt;
+&lt;code&gt;python 3.8.10&lt;/code&gt;&lt;br /&gt;
+・&lt;code&gt;requests==2.25.1&lt;/code&gt;&lt;br /&gt;
+・&lt;code&gt;pandas==1.3.1&lt;/code&gt;&lt;/p&gt;
+&lt;h2 id=&#34;実装&#34;&gt;実装&lt;/h2&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-py&#34; data-lang=&#34;py&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;import&lt;/span&gt; requests &lt;span style=&#34;color:#66d9ef&#34;&gt;as&lt;/span&gt; rq
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;import&lt;/span&gt; pandas &lt;span style=&#34;color:#66d9ef&#34;&gt;as&lt;/span&gt; pd
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;url &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;https://covid19-japan-web-api.vercel.app/api/v1/positives?prefecture=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;{0}&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;prefectures &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; [&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;北海道&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;青森県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;岩手県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;宮城県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;秋田県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;山形県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;福島県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;茨城県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;栃木県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;群馬県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;埼玉県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;千葉県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;東京都&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;神奈川県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;新潟県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;富山県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;石川県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;福井県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;山梨県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;長野県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;岐阜県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;静岡県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;愛知県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;三重県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;滋賀県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;京都府&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;大阪府&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;兵庫県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;奈良県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;和歌山県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;鳥取県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;島根県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;岡山県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;広島県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;山口県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;徳島県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;香川県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;愛媛県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;高知県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;福岡県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;佐賀県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;長崎県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;熊本県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;大分県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;宮崎県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;鹿児島県&amp;#39;&lt;/span&gt;,&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;沖縄県&amp;#39;&lt;/span&gt;]
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;out_dataframe &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; pd&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;DataFrame()
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; p &lt;span style=&#34;color:#f92672&#34;&gt;in&lt;/span&gt; prefectures:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    tmp_url &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; url&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;format(p)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    response  &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; rq&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;get(tmp_url)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; response&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;status_code &lt;span style=&#34;color:#f92672&#34;&gt;==&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;200&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        dataframe_body &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; pd&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;DataFrame(response&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;json())
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        out_dataframe &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; out_dataframe&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;append(dataframe_body, ignore_index&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;True&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;out_dataframe&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;to_csv(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;result.csv&amp;#39;&lt;/span&gt;, mode&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;w&amp;#39;&lt;/span&gt;, encoding&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;utf-8&amp;#39;&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;参考&#34;&gt;参考&lt;/h2&gt;
+
+&lt;a href=&#34;https://requests-docs-ja.readthedocs.io/en/latest/&#34; target=&#34;_blank&#34;&gt;
+  &lt;div class=&#34;link-card&#34;&gt;
+    &lt;div class=&#34;link-card-title&#34;&gt;Requests: 人間のためのHTTP — requests-docs-ja 1.0.4 documentation&lt;/div&gt;
+    &lt;div class=&#34;link-card-hostname&#34;&gt;
+      
+      &lt;span&gt;requests-docs-ja.readthedocs.io&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/a&gt;</description>
     </item>
     
     <item>
@@ -112,7 +153,11 @@
       <pubDate>Mon, 27 Dec 2021 17:53:32 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-lambda-environment-variable-acquisition-on-python/</guid>
-      <description>準備 環境変数の設定 環境変数は、関数の未公開バージョンで定義します。バージョンを公開するとき、他のバージョン固有の設定とともに、そのバージョン</description>
+      <description>&lt;h2 id=&#34;準備&#34;&gt;準備&lt;/h2&gt;
+&lt;h3 id=&#34;環境変数の設定&#34;&gt;環境変数の設定&lt;/h3&gt;
+&lt;p&gt;環境変数は、関数の未公開バージョンで定義します。バージョンを公開するとき、他のバージョン固有の設定とともに、そのバージョンの環境変数がロックされます。&lt;br /&gt;
+関数の環境変数を作成するには、キーと値を定義します。関数は、キーの名前を使用して、環境変数の値を取得します。&lt;br /&gt;
+&lt;strong&gt;Lambda コンソールで環境変数を設定するには&lt;/strong&gt;&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -121,7 +166,8 @@
       <pubDate>Mon, 27 Dec 2021 17:33:59 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-lambda-common-dynamodb-operation-util-in-python/</guid>
-      <description>python での DBUtil の作成方法 以下に、Python で AWS Lambda 内で共通的に使用される DynamoDB 操作のためのユーティリティクラスの例を示します。このクラスを使用すると、</description>
+      <description>&lt;h2 id=&#34;python-での-dbutil-の作成方法&#34;&gt;python での DBUtil の作成方法&lt;/h2&gt;
+&lt;p&gt;以下に、Python で AWS Lambda 内で共通的に使用される DynamoDB 操作のためのユーティリティクラスの例を示します。このクラスを使用すると、DynamoDB テーブルへのアクセスや操作が容易になります。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -130,7 +176,10 @@
       <pubDate>Mon, 27 Dec 2021 16:14:46 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-lambda-by-s3-file-tmp-directory-save/</guid>
-      <description>tmp ディレクトリ説明 各実行環境は、/tmp ディレクトリ内の 512 MB~ 10240 MB のディスク領域を提供します。ディレクトリのコンテンツは、実行環境が停止された</description>
+      <description>&lt;h2 id=&#34;tmp-ディレクトリ説明&#34;&gt;tmp ディレクトリ説明&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;各実行環境は、&lt;code&gt;/tmp&lt;/code&gt; ディレクトリ内の &lt;code&gt;512 MB&lt;/code&gt;~ &lt;code&gt;10240 MB&lt;/code&gt; のディスク領域を提供します。ディレクトリのコンテンツは、実行環境が停止された際に維持され、複数の呼び出しに使用できる一時的なキャッシュを提供します。キャッシュに保存したデータが存在するかどうかを確認するための追加コードを追加できます。デプロイのサイズ制限の詳細については、「&lt;a href=&#34;https://docs.aws.amazon.com/ja_jp/lambda/latest/dg/gettingstarted-limits.html&#34;&gt;Lambda クォータ&lt;/a&gt;」を参照してください。&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     
     <item>
@@ -139,7 +188,50 @@
       <pubDate>Mon, 27 Dec 2021 12:18:23 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-execute-stepfunction/</guid>
-      <description>実装方法 Python の boto3 ライブラリを使用して AWS Step Functions を実行するには、以下の手順に従います。 boto3 モジュールをインポートします。 import boto3 Step Functions クライアントを作成しま</description>
+      <description>&lt;h2 id=&#34;実装方法&#34;&gt;実装方法&lt;/h2&gt;
+&lt;p&gt;Python の &lt;code&gt;boto3&lt;/code&gt; ライブラリを使用して AWS Step Functions を実行するには、以下の手順に従います。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;code&gt;boto3&lt;/code&gt; モジュールをインポートします。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-py&#34; data-lang=&#34;py&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;import&lt;/span&gt; boto3
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;2&#34;&gt;
+&lt;li&gt;Step Functions クライアントを作成します。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-py&#34; data-lang=&#34;py&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sfn &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; boto3&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;client(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;stepfunctions&amp;#39;&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;3&#34;&gt;
+&lt;li&gt;Step Functions の実行には、ステートマシンの ARN（Amazon Resource Name）が必要です。ステートマシンの ARN を取得するためには、AWS Step Functions コンソールでステートマシンを作成し、その ARN を確認する必要があります。&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;start_execution&lt;/code&gt; メソッドを使用してステートマシンを実行します。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-py&#34; data-lang=&#34;py&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# -*- coding: utf-8 -*-&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;import&lt;/span&gt; boto3
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sfn &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; boto3&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;client(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;stepfunctions&amp;#39;&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;def&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;execute&lt;/span&gt;(state_machine_arn, input_message_body):
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;&amp;#34;&amp;#34;StepFunctionsを呼び出す関数
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;    Args:
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;        state_machine_arn: 呼び出したいStepFunctionsの名前
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;        input_message_body: StepFunctionsを呼び出す際のメッセージ
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;    &amp;#34;&amp;#34;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    response &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; sfn&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;start_execution(
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        stateMachineArn&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;state_machine_arn,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        input&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;input_message_body,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    )
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    execution_arn &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; response&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;get(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;executionArn&amp;#39;&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    print(&lt;span style=&#34;color:#e6db74&#34;&gt;f&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Started Step Function execution: &lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;{&lt;/span&gt;execution_arn&lt;span style=&#34;color:#e6db74&#34;&gt;}&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;     &lt;span style=&#34;color:#75715e&#34;&gt;# ステートマシンの実行結果の取得&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    execution_output &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; sfn&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;describe_execution(
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        executionArn&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;execution_arn
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    )
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    print(execution_output)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#75715e&#34;&gt;# ステートマシンの実行状態の監視&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;while&lt;/span&gt; execution_output[&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;status&amp;#39;&lt;/span&gt;] &lt;span style=&#34;color:#f92672&#34;&gt;==&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;RUNNING&amp;#39;&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        execution_output &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; sfn&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;describe_execution(
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            executionArn&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;execution_arn
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        )
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        print(&lt;span style=&#34;color:#e6db74&#34;&gt;f&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Execution status: &lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;{&lt;/span&gt;execution_output[&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;status&amp;#34;&lt;/span&gt;]&lt;span style=&#34;color:#e6db74&#34;&gt;}&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;上記の例では、&lt;code&gt;describe_execution&lt;/code&gt; メソッドを使用してステートマシンの実行結果を取得し、実行状態を監視しています。ステートマシンが実行中の場合は、&lt;code&gt;status&lt;/code&gt; が&lt;code&gt;RUNNING&lt;/code&gt;となります。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -148,7 +240,24 @@
       <pubDate>Mon, 27 Dec 2021 12:15:01 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-lambda-queue-send-in-python/</guid>
-      <description>実装方法 Python で AWS Lambda からキューにメッセージを送信するには、以下の手順に従います。 boto3モジュールをインポートします。 import boto3 SQS (Simple Queue Service) クライアント</description>
+      <description>&lt;h2 id=&#34;実装方法&#34;&gt;実装方法&lt;/h2&gt;
+&lt;p&gt;Python で AWS Lambda からキューにメッセージを送信するには、以下の手順に従います。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;code&gt;boto3&lt;/code&gt;モジュールをインポートします。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-py&#34; data-lang=&#34;py&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;import&lt;/span&gt; boto3
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;2&#34;&gt;
+&lt;li&gt;SQS (Simple Queue Service) クライアントを作成します。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-py&#34; data-lang=&#34;py&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sqs &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; boto3&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;client(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;sqs&amp;#39;&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;3&#34;&gt;
+&lt;li&gt;
+&lt;p&gt;メッセージを送信するためのキューの URL を取得します。キューの URL は、AWS Management Console や AWS CLI、または AWS SDK の他のメソッドを使用して取得できます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;send_message&lt;/code&gt;メソッドを使用してメッセージを送信します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     
     <item>
@@ -157,7 +266,9 @@
       <pubDate>Mon, 27 Dec 2021 12:06:59 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-lambda-common-logging-util-in-python/</guid>
-      <description>実装方法 以下に、Python で AWS Lambda 内で共通的に使用されるログ出力のためのユーティリティクラスの例を示します。このクラスを使用すると、Lamb</description>
+      <description>&lt;img alt=&#34;PythonでのAWS Lambda共通ログ出力Util&#34; src=&#34;https://seiri-blog.github.io/images/AWS.png&#34;/&gt;
+&lt;h2 id=&#34;実装方法&#34;&gt;実装方法&lt;/h2&gt;
+&lt;p&gt;以下に、Python で AWS Lambda 内で共通的に使用されるログ出力のためのユーティリティクラスの例を示します。このクラスを使用すると、Lambda 関数のログを簡単に出力することができます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -166,7 +277,52 @@
       <pubDate>Mon, 27 Dec 2021 11:54:25 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-lambda-common-authorization-util-in-python/</guid>
-      <description>実装方法 Cognito User Pool を使用するためのユーティリティクラスの例を示します。このクラスは、AWS SDK の boto3 を使用して Cognito User Pool とのインタラクションを簡素化しま</description>
+      <description>&lt;h2 id=&#34;実装方法&#34;&gt;実装方法&lt;/h2&gt;
+&lt;p&gt;Cognito User Pool を使用するためのユーティリティクラスの例を示します。このクラスは、AWS SDK の boto3 を使用して Cognito User Pool とのインタラクションを簡素化します。&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-py&#34; data-lang=&#34;py&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;import&lt;/span&gt; boto3
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;class&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;CognitoUtils&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;def&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;__init__&lt;/span&gt;(self, user_pool_id, client_id):
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        self&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;user_pool_id &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; user_pool_id
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        self&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;client_id &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; client_id
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        self&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;cognito_client &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; boto3&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;client(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;cognito-idp&amp;#39;&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;def&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;sign_up_user&lt;/span&gt;(self, username, password, attributes&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;None&lt;/span&gt;):
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        user_attributes &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; [
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            {&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Name&amp;#39;&lt;/span&gt;: attr_name, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Value&amp;#39;&lt;/span&gt;: attr_value}
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; attr_name, attr_value &lt;span style=&#34;color:#f92672&#34;&gt;in&lt;/span&gt; attributes&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;items()
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        ] &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; attributes &lt;span style=&#34;color:#66d9ef&#34;&gt;else&lt;/span&gt; []
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        response &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; self&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;cognito_client&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;sign_up(
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            ClientId&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;self&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;client_id,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            Username&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;username,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            Password&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;password,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            UserAttributes&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;user_attributes
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        )
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; response
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;def&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;confirm_sign_up&lt;/span&gt;(self, username, confirmation_code):
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        response &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; self&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;cognito_client&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;confirm_sign_up(
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            ClientId&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;self&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;client_id,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            Username&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;username,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            ConfirmationCode&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;confirmation_code
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        )
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; response
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;def&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;initiate_auth&lt;/span&gt;(self, username, password):
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        response &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; self&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;cognito_client&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;initiate_auth(
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            ClientId&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;self&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;client_id,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            AuthFlow&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;USER_PASSWORD_AUTH&amp;#39;&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            AuthParameters&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;{
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;USERNAME&amp;#39;&lt;/span&gt;: username,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;PASSWORD&amp;#39;&lt;/span&gt;: password
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            }
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        )
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; response
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;上記の例では、&lt;code&gt;CognitoUtils&lt;/code&gt;というクラスが定義されています。このクラスは Cognito User Pool との操作をラップしています。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -175,7 +331,8 @@
       <pubDate>Mon, 27 Dec 2021 11:22:36 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-lambda-common-response-util-in-python/</guid>
-      <description>共通レスポンス Util 以下に、Python で AWS Lambda 内で共通的に使用されるレスポンスのためのユーティリティクラスの例を示します。このクラスを使用すると</description>
+      <description>&lt;h2 id=&#34;共通レスポンス-util&#34;&gt;共通レスポンス Util&lt;/h2&gt;
+&lt;p&gt;以下に、Python で AWS Lambda 内で共通的に使用されるレスポンスのためのユーティリティクラスの例を示します。このクラスを使用すると、Lambda 関数のレスポンスを簡単に作成および返却することができます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -184,7 +341,60 @@
       <pubDate>Thu, 23 Dec 2021 12:51:07 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-fill-data/</guid>
-      <description>実装例 def padding_formatter(item, padding, data_type): &amp;#34;&amp;#34;&amp;#34; 引数で指定された桁数までデータを埋める 埋める内容は以下の通り ・データ型[numeric: 数字] 先頭0埋め ・データ型[half</description>
+      <description>&lt;h2 id=&#34;実装例&#34;&gt;実装例&lt;/h2&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-padding_formatter.py&#34; data-lang=&#34;padding_formatter.py&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;def&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;padding_formatter&lt;/span&gt;(item, padding, data_type):
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;&amp;#34;&amp;#34; 引数で指定された桁数までデータを埋める
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;        埋める内容は以下の通り
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;        ・データ型[numeric: 数字]   先頭0埋め
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;        ・データ型[half: 半角]      後ろ半角スペース埋め
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;        ・データ型[full: 全角]      後ろ全角スペース埋め
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;    Args:
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;        item: 項目
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;        padding: 桁数(byte数ではない)
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;                例  全角で64byte項目の場合は「32」桁を指定
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;        data_type: データ型[numeric: 数字, half: 半角, full: 全角]
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;    Returns:
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;        固定長分埋めた項目
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;    &amp;#34;&amp;#34;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    out_item &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; str(item)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; data_type &lt;span style=&#34;color:#f92672&#34;&gt;==&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;numeric&amp;#39;&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        out_item &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; str(item)&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;zfill(padding)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;elif&lt;/span&gt; data_type &lt;span style=&#34;color:#f92672&#34;&gt;==&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;half&amp;#39;&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        out_item &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; str(item)&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;ljust(padding, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;elif&lt;/span&gt; data_type &lt;span style=&#34;color:#f92672&#34;&gt;==&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;full&amp;#39;&lt;/span&gt;:
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        out_item &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; str(item)&lt;span style=&#34;color:#f92672&#34;&gt;.&lt;/span&gt;ljust(padding, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;　&amp;#39;&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; out_item
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;参考&#34;&gt;参考&lt;/h1&gt;
+
+&lt;a href=&#34;https://note.nkmk.me/python-zero-padding/&#34; target=&#34;_blank&#34;&gt;
+  &lt;div class=&#34;link-card&#34;&gt;
+    &lt;div class=&#34;link-card-title&#34;&gt;Pythonで文字列・数値をゼロ埋め（ゼロパディング） | note.nkmk.me&lt;/div&gt;
+    &lt;div class=&#34;link-card-hostname&#34;&gt;
+      
+      &lt;div class=&#34;link-card-hostname-img&#34;&gt;
+        &lt;img alt=&#34;icon&#34; src=&#34;https://note.nkmk.me/favicon.ico&#34;&gt;
+      &lt;/div&gt;
+      
+      &lt;span&gt;note.nkmk.me&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/a&gt;
+
+
+&lt;a href=&#34;https://note.nkmk.me/python-rjust-center-ljust/&#34; target=&#34;_blank&#34;&gt;
+  &lt;div class=&#34;link-card&#34;&gt;
+    &lt;div class=&#34;link-card-title&#34;&gt;Pythonで文字列・数値を右寄せ、中央寄せ、左寄せ | note.nkmk.me&lt;/div&gt;
+    &lt;div class=&#34;link-card-hostname&#34;&gt;
+      
+      &lt;div class=&#34;link-card-hostname-img&#34;&gt;
+        &lt;img alt=&#34;icon&#34; src=&#34;https://note.nkmk.me/favicon.ico&#34;&gt;
+      &lt;/div&gt;
+      
+      &lt;span&gt;note.nkmk.me&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/a&gt;</description>
     </item>
     
     <item>
@@ -193,7 +403,14 @@
       <pubDate>Thu, 23 Dec 2021 12:38:42 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-dbsession-class/</guid>
-      <description>SQLAlchemy とは SQLAlchemy とは、python の中では最もよく利用されている ORM の一つです。 ORM 以外にも以下の機能を持ちます。 1.データベースへの接続、SQL の実行</description>
+      <description>&lt;h2 id=&#34;sqlalchemy-とは&#34;&gt;SQLAlchemy とは&lt;/h2&gt;
+&lt;p&gt;SQLAlchemy とは、python の中では最もよく利用されている ORM の一つです。&lt;br /&gt;
+ORM 以外にも以下の機能を持ちます。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;1.データベースへの接続、SQL の実行 2.メタデータ&lt;br /&gt;
+3.SQL Expression Language&lt;br /&gt;
+4.ORM&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     
   </channel>

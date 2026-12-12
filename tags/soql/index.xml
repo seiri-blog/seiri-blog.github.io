@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/soql/</link>
     <description>Recent content in SOQL on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Sat, 18 Apr 2026 19:13:03 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/soql/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Sat, 18 Apr 2026 19:13:03 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-soql-vs-sosl/</guid>
-      <description>SOQL vs SOSLの使い分け完全ガイド：現場で迷わない検索設計 Salesforce開発において、必ずと言っていいほど悩むのが「SOQLとSOSL、</description>
+      <description>&lt;h2 id=&#34;soql-vs-soslの使い分け完全ガイド現場で迷わない検索設計&#34;&gt;SOQL vs SOSLの使い分け完全ガイド：現場で迷わない検索設計&lt;/h2&gt;
+&lt;p&gt;Salesforce開発において、必ずと言っていいほど悩むのが「SOQLとSOSL、どっちを使うべきか」という問題です。どちらもデータ検索のための言語ですが、用途を間違えるとパフォーマンス低下や使いにくいシステムの原因になります。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +25,8 @@
       <pubDate>Thu, 07 Dec 2023 19:33:43 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-soql-introduction/</guid>
-      <description>SOQL とは SOQL（Salesforce Object Query Language）は、Salesforce のデータをクエリするために特別に設計されたクエリ言語です。</description>
+      <description>&lt;h2 id=&#34;soql-とは&#34;&gt;SOQL とは&lt;/h2&gt;
+&lt;p&gt;SOQL（Salesforce Object Query Language）は、Salesforce のデータをクエリするために特別に設計されたクエリ言語です。SQL（Structured Query Language）に似ていますが、Salesforce のデータモデルに合わせて調整されています。SOQL を使用すると、Salesforce オブジェクトからデータを取得できます。これには、Account などの標準オブジェクトやユーザーが作成したカスタムオブジェクトが含まれます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -31,7 +35,8 @@
       <pubDate>Thu, 07 Dec 2023 19:24:51 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-soql-sub-query/</guid>
-      <description>SOQL のサブクエリ SOQL では、条件中にサブクエリを使用して親オブジェクトと子オブジェクトの関連を確認することができます。以下は、条件中でのサブクエリ</description>
+      <description>&lt;h2 id=&#34;soql-のサブクエリ&#34;&gt;SOQL のサブクエリ&lt;/h2&gt;
+&lt;p&gt;SOQL では、条件中にサブクエリを使用して親オブジェクトと子オブジェクトの関連を確認することができます。以下は、条件中でのサブクエリの例です。&lt;/p&gt;</description>
     </item>
     
   </channel>

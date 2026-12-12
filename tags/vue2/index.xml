@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>vue2 on Seiri Tech Blog</title>
+    <title>Vue2 on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/vue2/</link>
-    <description>Recent content in vue2 on Seiri Tech Blog</description>
+    <description>Recent content in Vue2 on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Thu, 26 Oct 2023 09:28:52 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/vue2/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Thu, 26 Oct 2023 09:28:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/vue3-and-vue2-difference/</guid>
-      <description>Vue3 とは Vue.js 3（または Vue3）は、Vue.js の最新のメジャーバージョンであり、Vue.js のコアチームによって開発されました。Vue.js 3</description>
+      <description>&lt;h2 id=&#34;vue3-とは&#34;&gt;Vue3 とは&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;Vue.js 3&lt;/code&gt;（または &lt;code&gt;Vue3&lt;/code&gt;）は、&lt;code&gt;Vue.js&lt;/code&gt; の最新のメジャーバージョンであり、&lt;code&gt;Vue.js&lt;/code&gt; のコアチームによって開発されました。&lt;code&gt;Vue.js 3&lt;/code&gt; は、パフォーマンスの向上、&lt;code&gt;TypeScript&lt;/code&gt; サポートの向上、コンポジション API の導入など、多くの新機能と改善を提供しています。&lt;/p&gt;</description>
     </item>
     
   </channel>

@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>hugo on Seiri Tech Blog</title>
+    <title>Hugo on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/hugo/</link>
-    <description>Recent content in hugo on Seiri Tech Blog</description>
+    <description>Recent content in Hugo on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Tue, 26 Aug 2025 11:51:21 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/hugo/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,7 @@
       <pubDate>Tue, 26 Aug 2025 11:51:21 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/how-to-install-hugo/</guid>
-      <description>静的サイトジェネレーター「Hugo」は、高速なビルド性能とシンプルな運用で人気のあるツールです。特にブログやポートフォリオサイトを作る際に非</description>
+      <description>&lt;p&gt;静的サイトジェネレーター「Hugo」は、高速なビルド性能とシンプルな運用で人気のあるツールです。特にブログやポートフォリオサイトを作る際に非常に役立ちます。本記事では、&lt;strong&gt;Mac で Hugo をインストールする方法&lt;/strong&gt;を 3 つ紹介します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +24,36 @@
       <pubDate>Mon, 17 Apr 2023 12:53:09 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/create-hugo-site/</guid>
-      <description>環境構築 今回は Win11 システムでの環境構築方法を説明致します。 下記 URL で hugo をダウロードする https://github.com/gohugoio/hugo/releases/download/v0.111.3/hugo_extended_0.111.3_windows-amd64.zip ※上記ダウンロードできない場合直接 https://github.com/gohugoio/hugo/releases にアクセスして、Wi</description>
+      <description>&lt;h2 id=&#34;環境構築&#34;&gt;環境構築&lt;/h2&gt;
+&lt;p&gt;今回は Win11 システムでの環境構築方法を説明致します。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;下記 URL で hugo をダウロードする&lt;br /&gt;
+&lt;a href=&#34;https://github.com/gohugoio/hugo/releases/download/v0.111.3/hugo_extended_0.111.3_windows-amd64.zip&#34;&gt;https://github.com/gohugoio/hugo/releases/download/v0.111.3/hugo_extended_0.111.3_windows-amd64.zip&lt;/a&gt;&lt;br /&gt;
+※上記ダウンロードできない場合直接 &lt;a href=&#34;https://github.com/gohugoio/hugo/releases&#34;&gt;https://github.com/gohugoio/hugo/releases&lt;/a&gt; にアクセスして、Windows のバージョンをダウンロードしてくだい。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ダウンロードしたファイルを解凍する&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;C&lt;/code&gt;ドライブに &lt;code&gt;c:/hugo/bin&lt;/code&gt; フォルダを作成する&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;解凍したファイルに &lt;code&gt;hugo.exe&lt;/code&gt; を &lt;code&gt;c:/hugo/bin&lt;/code&gt; に移動する&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/fa606ea9-3bdc-40d5-5c79-8ffe1d3b0afd.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/fa606ea9-3bdc-40d5-5c79-8ffe1d3b0afd.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;システム環境変数設定を開いて、Path に&lt;code&gt;c:/hugo/bin&lt;/code&gt;を追加して保存する&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/205112d6-f4ab-2111-bc46-3d29526ce201.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/205112d6-f4ab-2111-bc46-3d29526ce201.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;最後は &lt;code&gt;cmd&lt;/code&gt;を起動してい&lt;code&gt;hugo version&lt;/code&gt;を実行する&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/31c483b8-81e1-69f3-ac2e-4533e13e8e5e.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/31c483b8-81e1-69f3-ac2e-4533e13e8e5e.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     
     <item>
@@ -31,7 +62,27 @@
       <pubDate>Sat, 25 Mar 2023 17:04:20 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/hugo-and-hexo-difference/</guid>
-      <description>Hugo と Hexo は、両方とも静的サイトジェネレーターですが、いくつかの違いがあります。 開発言語：Hugo は Go 言語で書かれており、Hexo は JavaScript で書かれて</description>
+      <description>&lt;h2 id=&#34;hugo-と-hexo-は両方とも静的サイトジェネレーターですがいくつかの違いがあります&#34;&gt;Hugo と Hexo は、両方とも静的サイトジェネレーターですが、いくつかの違いがあります。&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;開発言語：&lt;code&gt;Hugo&lt;/code&gt; は &lt;strong&gt;Go&lt;/strong&gt; 言語で書かれており、Hexo は &lt;strong&gt;JavaScript&lt;/strong&gt; で書かれています。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;テンプレートエンジン：&lt;code&gt;Hugo&lt;/code&gt; は &lt;strong&gt;Go&lt;/strong&gt; のテンプレートエンジンを使用していますが、&lt;code&gt;Hexo&lt;/code&gt; は &lt;strong&gt;Swig&lt;/strong&gt; という &lt;strong&gt;JavaScript&lt;/strong&gt; のテンプレートエンジンを使用しています。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;プラグインの数：&lt;code&gt;Hexo&lt;/code&gt; は多くのプラグインがあり、&lt;strong&gt;機能の追加や拡張&lt;/strong&gt;が容易です。一方、&lt;code&gt;Hugo&lt;/code&gt; にも多数のプラグインがありますが、&lt;code&gt;Hexo&lt;/code&gt; ほど多くはありません。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;パフォーマンス：&lt;code&gt;Hugo&lt;/code&gt; は&lt;strong&gt;非常に高速&lt;/strong&gt;で、大規模なサイトでもスムーズに動作します。&lt;code&gt;Hexo&lt;/code&gt; も高速ですが、&lt;code&gt;Hugo&lt;/code&gt; ほど高速ではありません。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;コミュニティの規模：&lt;code&gt;Hexo&lt;/code&gt; の&lt;strong&gt;コミュニティは非常に活発&lt;/strong&gt;で、&lt;strong&gt;質問やサポートが豊富&lt;/strong&gt;にあります。&lt;code&gt;Hugo&lt;/code&gt; のコミュニティも活発ですが、&lt;code&gt;Hexo&lt;/code&gt; ほどではありません。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;どちらが優れているかは、使用目的や個人の好みによって異なります。&lt;code&gt;Hugo&lt;/code&gt; は&lt;strong&gt;高速でパフォーマンスが高い&lt;/strong&gt;ため、&lt;strong&gt;大規模なサイト&lt;/strong&gt;を構築する場合に適しています。一方、&lt;code&gt;Hexo&lt;/code&gt; は &lt;strong&gt;JavaScript&lt;/strong&gt; で書かれているため、&lt;strong&gt;フロントエンド&lt;/strong&gt;開発者にとって親しみやすく、&lt;strong&gt;豊富なプラグイン&lt;/strong&gt;があるため、&lt;strong&gt;開発の拡張性が高い&lt;/strong&gt;です。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     
   </channel>

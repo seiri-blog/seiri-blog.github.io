@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/github-copilot/</link>
     <description>Recent content in Github Copilot on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Tue, 21 Apr 2026 20:43:58 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/github-copilot/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,14 @@
       <pubDate>Tue, 21 Apr 2026 20:43:58 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/github-copilot-how-to-make-and-use-agent-introduction/</guid>
-      <description>はじめに GitHub Copilot を使っていて、こんなこと思ったことないですか？ 毎回同じ説明を書くのがダルい 出てくるコードの品質がバラバラ チームで使うと統一感がな</description>
+      <description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;
+&lt;p&gt;GitHub Copilot を使っていて、こんなこと思ったことないですか？&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;毎回同じ説明を書くのがダルい&lt;/li&gt;
+&lt;li&gt;出てくるコードの品質がバラバラ&lt;/li&gt;
+&lt;li&gt;チームで使うと統一感がない&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;その原因はシンプルです👇&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +31,12 @@
       <pubDate>Tue, 21 Apr 2026 20:37:58 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/github-copilot-introduction/</guid>
-      <description>はじめに 「AIがコード書いてくれるらしい」 そんなノリで GitHub Copilot を触ってみて、 👉 思ったより微妙 👉 結局あまり使ってない …こうなってる人、かなり多いで</description>
+      <description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;
+&lt;p&gt;「AIがコード書いてくれるらしい」&lt;br /&gt;
+そんなノリで GitHub Copilot を触ってみて、&lt;/p&gt;
+&lt;p&gt;👉 思ったより微妙&lt;br /&gt;
+👉 結局あまり使ってない&lt;/p&gt;
+&lt;p&gt;…こうなってる人、かなり多いです。&lt;/p&gt;</description>
     </item>
     
   </channel>

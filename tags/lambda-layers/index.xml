@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/lambda-layers/</link>
     <description>Recent content in Lambda-Layers on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Fri, 22 Jul 2022 12:03:11 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/lambda-layers/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Fri, 22 Jul 2022 12:03:11 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-lambda/</guid>
-      <description>AWS Lambda とは Lambda はサーバーをプロビジョニングしたり管理しなくてもコードを実行できるコンピューティングサービスです。Lambda は可用性の高いコンピ</description>
+      <description>&lt;h2 id=&#34;aws-lambda-とは&#34;&gt;AWS Lambda とは&lt;/h2&gt;
+&lt;p&gt;Lambda はサーバーをプロビジョニングしたり管理しなくてもコードを実行できるコンピューティングサービスです。Lambda は可用性の高いコンピューティングインフラストラクチャでコードを実行し、コンピューティングリソースの管理をすべて担当します。これにはサーバーおよびオペレーティングシステムのメンテナンス、容量のプロビジョニングおよびオートスケーリング、コードのモニタリングおよびログ記録などが含まれます。Lambda を使用すると、実質どのようなタイプのアプリケーションやバックエンドサービスに対してもコードを実行できます。必要なのは、Lambda がサポートするいずれかの言語でコードを指定することだけです。&lt;/p&gt;</description>
     </item>
     
   </channel>

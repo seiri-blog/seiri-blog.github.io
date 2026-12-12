@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>debug on Seiri Tech Blog</title>
+    <title>Debug on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/debug/</link>
-    <description>Recent content in debug on Seiri Tech Blog</description>
+    <description>Recent content in Debug on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Fri, 09 Jun 2023 18:05:01 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/debug/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,21 @@
       <pubDate>Fri, 09 Jun 2023 18:05:01 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-apex-debug/</guid>
-      <description>Salesforce のデバッグ方法 デバッグログの有効化: Salesforce のセットアップで、デバッグログを有効にすることができます。デバッグログは、Apex コードやトリガーの</description>
+      <description>&lt;h2 id=&#34;salesforce-のデバッグ方法&#34;&gt;Salesforce のデバッグ方法&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;デバッグログの有効化: Salesforce のセットアップで、デバッグログを有効にすることができます。デバッグログは、Apex コードやトリガーの実行情報、SOQL クエリ、DML 操作などの詳細な情報を提供します。デバッグログは開発者コンソールまたはログのリストビューからアクセスできます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;System.debug メソッドの使用: Apex コード内で System.debug メソッドを使用して変数の値やメッセージを出力することができます。これにより、実行中のコードのステップバイステップのトレースが可能になります。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;エクセプションのキャッチと処理: Apex コード内で例外をキャッチして、エラーメッセージや関連するデータを取得し、適切な処理を行うことができます。例外の情報は、デバッグログやメール通知などの方法で記録・表示できます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;開発者コンソールの使用: 開発者コンソールは Salesforce の統合開発環境（IDE）であり、Apex コードの実行、デバッグログの表示、SOQL クエリの実行などが可能です。また、開発者コンソールには便利なデバッグツールやログ監視ツールも備わっています。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     
   </channel>

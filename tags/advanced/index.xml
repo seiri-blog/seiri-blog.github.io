@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>advanced on Seiri Tech Blog</title>
+    <title>Advanced on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/advanced/</link>
-    <description>Recent content in advanced on Seiri Tech Blog</description>
+    <description>Recent content in Advanced on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Thu, 29 Dec 2022 19:36:52 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/advanced/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,9 @@
       <pubDate>Thu, 29 Dec 2022 19:36:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/git-config-core-ignorecase/</guid>
-      <description>Git でのファイル名の大文字・小文字区別の説明 Git はファイル名の大文字・小文字を区別します。 例えば、「hello.txt」と「Hello.txt」</description>
+      <description>&lt;h2 id=&#34;git-でのファイル名の大文字小文字区別の説明&#34;&gt;Git でのファイル名の大文字・小文字区別の説明&lt;/h2&gt;
+&lt;p&gt;Git はファイル名の大文字・小文字を区別します。&lt;/p&gt;
+&lt;p&gt;例えば、「hello.txt」と「Hello.txt」は Git 上では別のファイルとして扱われます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +26,69 @@
       <pubDate>Thu, 29 Dec 2022 19:36:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/git-advanced-operation-part1/</guid>
-      <description>Git の上級操作方法 Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。 マージ: master ブランチから最新のソースを取得し、ne</description>
+      <description>&lt;h2 id=&#34;git-の上級操作方法&#34;&gt;Git の上級操作方法&lt;/h2&gt;
+&lt;p&gt;Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。&lt;/p&gt;
+&lt;h3 id=&#34;マージ&#34;&gt;マージ:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;master ブランチから最新のソースを取得し、new_feature ブランチに切り替えて、master ブランチのソースを new_feature ブランチにマージ&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# masterブランチから最新のソースから取得
+$ git pull origin master
+
+# new_featureブランチに切り替え
+$ git checkout new_feature
+
+# new_featureブランチでの作業を行う
+# ...
+
+# masterブランチをnew_featureブランチにマージ
+$ git merge master
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;リモートリポジトリの管理&#34;&gt;リモートリポジトリの管理:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;リモートリポジトリとのやり取りを行うことで、チームでの作業やバックアップを行うことができます。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# リモートリポジトリを追加
+$ git remote add origin https://github.com/username/repo.git
+
+# リモートリポジトリにプッシュ
+$ git push origin master
+
+# リモートリポジトリからプル
+$ git pull origin master
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;コミットの履歴の修正&#34;&gt;コミットの履歴の修正:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;git rebase や git revert を使って、コミットの履歴を修正することができます。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# コミット履歴を編集
+$ git rebase -i HEAD~3
+
+#選択したコミットを取り消す
+$ git revert [commit hash]
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;ファイルの差分の解析&#34;&gt;ファイルの差分の解析:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;git diff を使って、ファイルの差分を解析することができます。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# ファイルの差分を確認
+$ git diff path/to/file.txt
+
+# 2つのコミット間の差分を確認
+$ git diff [commit hash1] [commit hash2]
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;git-stash&#34;&gt;git stash:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;作業中の変更を一時的に保存し、別のブランチに切り替えることができます。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;#ステージングエリアからの変更を保存
+$ git stash save &amp;#34;my changes&amp;#34;
+
+#スタッシュから変更を適用
+$ git stash apply stash@{0}
+
+#スタッシュを削除
+$ git stash drop stash@{0}
+&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;関連記事&#34;&gt;関連記事&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://seiri-blog.github.io/posts/git-config-core-ignorecase/&#34;&gt;【Git】ファイル名大文字&amp;amp;小文字を区別する方法&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     
     <item>
@@ -31,7 +97,84 @@
       <pubDate>Thu, 29 Dec 2022 19:36:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/git-advanced-operation-part2/</guid>
-      <description>Git の上級操作方法 Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。 タグの操作: タグを作成、削除、移動する方法。 # タ</description>
+      <description>&lt;h2 id=&#34;git-の上級操作方法&#34;&gt;Git の上級操作方法&lt;/h2&gt;
+&lt;p&gt;Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。&lt;/p&gt;
+&lt;h3 id=&#34;タグの操作&#34;&gt;タグの操作:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;タグを作成、削除、移動する方法。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# タグの作成
+$ git tag &amp;lt;tag_name&amp;gt;
+
+# タグの削除
+$ git tag -d &amp;lt;tag_name&amp;gt;
+
+# タグの移動
+$ git tag &amp;lt;new_tag_name&amp;gt; &amp;lt;old_tag_name&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;bisect-の操作&#34;&gt;bisect の操作:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;バグを見つけるために、コミット履歴を二分探索する方法&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# bisectを開始するコマンド
+$ git bisect start
+
+# 不具合があるコミットを指定
+$ git bisect bad
+
+# 不具合がないコミットを指定
+$ git bisect good &amp;lt;commit_id&amp;gt;
+
+# bisectisectによって判断したいテストスクリプトを実行するコマンド
+$ git bisect run &amp;lt;script&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;ログの操作&#34;&gt;ログの操作:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;ログ表示とログ表示形を指定する方法&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# コミットの履歴を表示
+$ git log
+
+# コミットの差分も表示
+$ git log -p
+
+# コミットの差分の統計も表示
+$ git log --stat
+
+# コミットの一覧を1行で表示
+$ git log --oneline
+
+# コミットのグラフを表示
+$ git log --graph
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;コミットの修正&#34;&gt;コミットの修正:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;直前のコミットを修正する方法&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# 直前のコミットに変更を加える
+$ git commit --amend
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;reset-の操作&#34;&gt;reset の操作:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;指定されたコミットに戻す方法&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# インデックスを前のコミットに戻す
+$ git reset
+
+# 作業ツリーも前のコミットに戻す
+$ git reset --hard
+
+# 指定したコミットに戻す
+$ git reset &amp;lt;commit_id&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;履歴の検索&#34;&gt;履歴の検索:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;ファイルを修正した人と Commit を探す方法&lt;/li&gt;
+&lt;/ul&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;# ファイルの各行が誰によって編集されたかを表示
+$ git blame &amp;lt;file&amp;gt;
+
+# 作業ツリー内から指定したパターンに一致する行を検索
+$ git grep &amp;lt;pattern&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;関連記事&#34;&gt;関連記事&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://seiri-blog.github.io/posts/git-advanced-operation-part1/&#34;&gt;【Git】上級操作方法(その１)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     
     <item>
@@ -40,7 +183,10 @@
       <pubDate>Thu, 29 Dec 2022 19:36:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/git-advanced-operation-part3/</guid>
-      <description>Git の上級操作方法 Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。 git cherry-pick: git cherry-pick コマンドは、特定のコミットを別のブランチ</description>
+      <description>&lt;h2 id=&#34;git-の上級操作方法&#34;&gt;Git の上級操作方法&lt;/h2&gt;
+&lt;p&gt;Git には様々な上級操作がありますが、今回は下記操作方法を説明したいと思います。&lt;/p&gt;
+&lt;h3 id=&#34;git-cherry-pick&#34;&gt;git cherry-pick:&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;git cherry-pick&lt;/code&gt; コマンドは、特定のコミットを別のブランチに適用するために使用します。これにより、複数のコミットを一度に適用することができます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -49,7 +195,12 @@
       <pubDate>Thu, 29 Dec 2022 19:36:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/git-operation/</guid>
-      <description>Git の用途と関連製品の紹介 Git はオープンソースの分散型バージョン管理システムです。 開発者が複数人で協力してソフトウェアを開発するために使用されま</description>
+      <description>&lt;h2 id=&#34;git-の用途と関連製品の紹介&#34;&gt;Git の用途と関連製品の紹介&lt;/h2&gt;
+&lt;p&gt;Git はオープンソースの分散型バージョン管理システムです。&lt;br /&gt;
+開発者が複数人で協力してソフトウェアを開発するために使用されます。&lt;br /&gt;
+Git は 2005 年に Linus Torvalds によって開発され、現在では世界中で広く使用されています。&lt;br /&gt;
+Git は開発者だけでなく、デザイナーや文筆者など幅広い分野で使用されており、ソフトウェア開発以外でも幅広い利用が可能です。&lt;br /&gt;
+Git は複数人での作業を効率的にするために、以下のような機能を提供します。&lt;/p&gt;</description>
     </item>
     
   </channel>

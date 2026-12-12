@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>sqlalchemy on Seiri Tech Blog</title>
+    <title>Sqlalchemy on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/sqlalchemy/</link>
-    <description>Recent content in sqlalchemy on Seiri Tech Blog</description>
+    <description>Recent content in Sqlalchemy on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Thu, 23 Dec 2021 12:38:42 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/sqlalchemy/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,14 @@
       <pubDate>Thu, 23 Dec 2021 12:38:42 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-dbsession-class/</guid>
-      <description>SQLAlchemy とは SQLAlchemy とは、python の中では最もよく利用されている ORM の一つです。 ORM 以外にも以下の機能を持ちます。 1.データベースへの接続、SQL の実行</description>
+      <description>&lt;h2 id=&#34;sqlalchemy-とは&#34;&gt;SQLAlchemy とは&lt;/h2&gt;
+&lt;p&gt;SQLAlchemy とは、python の中では最もよく利用されている ORM の一つです。&lt;br /&gt;
+ORM 以外にも以下の機能を持ちます。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;1.データベースへの接続、SQL の実行 2.メタデータ&lt;br /&gt;
+3.SQL Expression Language&lt;br /&gt;
+4.ORM&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     
   </channel>

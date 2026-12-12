@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/sosl/</link>
     <description>Recent content in SOSL on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Sat, 18 Apr 2026 19:16:47 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/sosl/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Sat, 18 Apr 2026 19:16:47 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-soql-group-by-guide/</guid>
-      <description>Apexで学ぶSOQLグループ化（GROUP BY）完全ガイド Apex開発においてデータ集計は非常に重要です。特に「レコード一覧を取得する」の</description>
+      <description>&lt;h2 id=&#34;apexで学ぶsoqlグループ化group-by完全ガイド&#34;&gt;Apexで学ぶSOQLグループ化（GROUP BY）完全ガイド&lt;/h2&gt;
+&lt;p&gt;Apex開発においてデータ集計は非常に重要です。特に「レコード一覧を取得する」のではなく、「傾向や統計を出す」場面ではSOQLのGROUP BYと集計関数をApexから扱う必要があります。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +25,8 @@
       <pubDate>Sat, 18 Apr 2026 19:16:47 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-sosl-dev/</guid>
-      <description>ApexでSOSLを使いこなす：取得・加工・操作の実践ガイド Salesforce開発において、SOSLは「キーワード検索」を実現するための非</description>
+      <description>&lt;h2 id=&#34;apexでsoslを使いこなす取得加工操作の実践ガイド&#34;&gt;ApexでSOSLを使いこなす：取得・加工・操作の実践ガイド&lt;/h2&gt;
+&lt;p&gt;Salesforce開発において、SOSLは「キーワード検索」を実現するための非常に強力なツールです。特にApexと組み合わせることで、ナレッジ検索やグローバル検索、類似データ抽出などを柔軟に実装できます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -31,7 +35,8 @@
       <pubDate>Sat, 18 Apr 2026 19:13:03 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-soql-vs-sosl/</guid>
-      <description>SOQL vs SOSLの使い分け完全ガイド：現場で迷わない検索設計 Salesforce開発において、必ずと言っていいほど悩むのが「SOQLとSOSL、</description>
+      <description>&lt;h2 id=&#34;soql-vs-soslの使い分け完全ガイド現場で迷わない検索設計&#34;&gt;SOQL vs SOSLの使い分け完全ガイド：現場で迷わない検索設計&lt;/h2&gt;
+&lt;p&gt;Salesforce開発において、必ずと言っていいほど悩むのが「SOQLとSOSL、どっちを使うべきか」という問題です。どちらもデータ検索のための言語ですが、用途を間違えるとパフォーマンス低下や使いにくいシステムの原因になります。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -40,7 +45,8 @@
       <pubDate>Sat, 18 Apr 2026 19:13:03 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-sosl-introduction/</guid>
-      <description>SOSL入門ガイド：Salesforce検索を最適化する第一歩 Salesforceでデータ検索を行う際、多くの開発者がまずSOQLを学びます</description>
+      <description>&lt;h2 id=&#34;sosl入門ガイドsalesforce検索を最適化する第一歩&#34;&gt;SOSL入門ガイド：Salesforce検索を最適化する第一歩&lt;/h2&gt;
+&lt;p&gt;Salesforceでデータ検索を行う際、多くの開発者がまずSOQLを学びます。しかし、実務で「キーワード検索」を実装しようとすると、SOQLだけでは限界があります。そこで登場するのがSOSL（Salesforce Object Search Language）です。&lt;/p&gt;</description>
     </item>
     
   </channel>

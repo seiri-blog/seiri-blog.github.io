@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/service-cloud/</link>
     <description>Recent content in Service Cloud on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Sat, 18 Apr 2026 19:07:52 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/service-cloud/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Sat, 18 Apr 2026 19:07:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-service-cloud-knowledge-dev-introduction/</guid>
-      <description>Service Cloud ナレッジ開発ガイド：SOQL検索からカスタマイズまで実践解説 Service Cloudのナレッジは、設定や運用だけでなく「開発」によってさらに強力な仕</description>
+      <description>&lt;h2 id=&#34;service-cloud-ナレッジ開発ガイドsoql検索からカスタマイズまで実践解説&#34;&gt;Service Cloud ナレッジ開発ガイド：SOQL検索からカスタマイズまで実践解説&lt;/h2&gt;
+&lt;p&gt;Service Cloudのナレッジは、設定や運用だけでなく「開発」によってさらに強力な仕組みに進化させることができます。特に、検索機能の最適化やApex／SOQLを活用したカスタマイズは、実務レベルで大きな差を生みます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +25,8 @@
       <pubDate>Sat, 18 Apr 2026 19:04:10 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-service-cloud-knowledge-introduction/</guid>
-      <description>Service Cloud ナレッジ管理完全ガイド：使われるナレッジを作る実践ノウハウ Service Cloudにおいて「ナレッジ（Knowledge）」は、サポート品質を安定さ</description>
+      <description>&lt;h2 id=&#34;service-cloud-ナレッジ管理完全ガイド使われるナレッジを作る実践ノウハウ&#34;&gt;Service Cloud ナレッジ管理完全ガイド：使われるナレッジを作る実践ノウハウ&lt;/h2&gt;
+&lt;p&gt;Service Cloudにおいて「ナレッジ（Knowledge）」は、サポート品質を安定させる最重要機能の一つです。しかし現場では「作ったのに使われない」「検索しても見つからない」といった問題が頻発します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -31,7 +35,8 @@
       <pubDate>Sat, 18 Apr 2026 19:01:37 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-service-cloud-omni-chanel-introduction/</guid>
-      <description>Service Cloud オムニチャネル対応完全ガイド：顧客体験を最大化する設計と運用 顧客との接点が多様化する現代において、メール、電話、チャット、SNSなど複数</description>
+      <description>&lt;h2 id=&#34;service-cloud-オムニチャネル対応完全ガイド顧客体験を最大化する設計と運用&#34;&gt;Service Cloud オムニチャネル対応完全ガイド：顧客体験を最大化する設計と運用&lt;/h2&gt;
+&lt;p&gt;顧客との接点が多様化する現代において、メール、電話、チャット、SNSなど複数チャネルを横断したサポートは当たり前になっています。しかし、チャネルを増やすだけでは顧客満足度は向上しません。むしろ設計を誤ると、対応漏れや二重対応が発生し、現場の負担は増大します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -40,7 +45,8 @@
       <pubDate>Sat, 18 Apr 2026 18:59:05 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-service-cloud-case-introduction/</guid>
-      <description>Service Cloud ケース管理 完全ガイド：設定から運用まで徹底解説 Service Cloudの中核機能である「ケース管理」は、カスタマーサポートの品質と効率を大きく左右し</description>
+      <description>&lt;h2 id=&#34;service-cloud-ケース管理-完全ガイド設定から運用まで徹底解説&#34;&gt;Service Cloud ケース管理 完全ガイド：設定から運用まで徹底解説&lt;/h2&gt;
+&lt;p&gt;Service Cloudの中核機能である「ケース管理」は、カスタマーサポートの品質と効率を大きく左右します。しかし実際には、「設定はしたけど現場で使われない」「データはあるが分析できない」といった問題もよく発生します。本記事では、ケース管理の具体的な設定方法と実務での運用ポイントを、初心者でも理解できるように解説します。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -49,7 +55,8 @@
       <pubDate>Sat, 18 Apr 2026 18:54:51 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-service-cloud-introduction/</guid>
-      <description>Service Cloud徹底解説：顧客体験を変革するカスタマーサポート基盤 現代のビジネスにおいて、顧客体験（CX）は企業の競争力を左右する最重要要素の一</description>
+      <description>&lt;h2 id=&#34;service-cloud徹底解説顧客体験を変革するカスタマーサポート基盤&#34;&gt;Service Cloud徹底解説：顧客体験を変革するカスタマーサポート基盤&lt;/h2&gt;
+&lt;p&gt;現代のビジネスにおいて、顧客体験（CX）は企業の競争力を左右する最重要要素の一つです。優れた製品や価格だけでは差別化が難しくなった今、いかに迅速かつ的確に顧客の課題を解決できるかが問われています。そこで注目されているのが、Salesforceの「Service Cloud」です。本記事では、Service Cloudの特徴や機能、導入メリット、活用事例について詳しく解説します。&lt;/p&gt;</description>
     </item>
     
   </channel>

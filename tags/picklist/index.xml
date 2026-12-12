@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>picklist on Seiri Tech Blog</title>
+    <title>Picklist on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/picklist/</link>
-    <description>Recent content in picklist on Seiri Tech Blog</description>
+    <description>Recent content in Picklist on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Tue, 12 Jul 2022 16:24:40 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/picklist/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,23 @@
       <pubDate>Tue, 12 Jul 2022 16:24:40 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-apex-get-picklist-value/</guid>
-      <description>Apex 選択リスト取得方法説明 Apex を使用して Salesforce 内の選択リストから値を取得する方法は以下の通りです。 最初に、選択リストが定義されているオブジェクトのフ</description>
+      <description>&lt;h2 id=&#34;apex-選択リスト取得方法説明&#34;&gt;Apex 選択リスト取得方法説明&lt;/h2&gt;
+&lt;p&gt;Apex を使用して Salesforce 内の選択リストから値を取得する方法は以下の通りです。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;最初に、選択リストが定義されているオブジェクトのフィールド情報を取得するために、「Schema.DescribeFieldResult」クラスを使用します。このクラスには、選択リストに関する情報が含まれています。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;Schema.&lt;span style=&#34;color:#a6e22e&#34;&gt;DescribeFieldResult&lt;/span&gt; fieldResult &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; Account.&lt;span style=&#34;color:#a6e22e&#34;&gt;Industry&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;getDescribe&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;2&#34;&gt;
+&lt;li&gt;次に、「Schema.PicklistEntry」クラスを使用して、選択リストから取得したいエントリを取得します。「Schema.PicklistEntry」クラスには、選択リストの中のすべてのエントリに関する情報が含まれています。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;List&lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;Schema.&lt;span style=&#34;color:#a6e22e&#34;&gt;PicklistEntry&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; picklistEntries &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; fieldResult.&lt;span style=&#34;color:#a6e22e&#34;&gt;getPicklistValues&lt;/span&gt;();
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;3&#34;&gt;
+&lt;li&gt;最後に、取得したエントリを使用して、選択リストの中から選択された値を取得することができます。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (Schema.&lt;span style=&#34;color:#a6e22e&#34;&gt;PicklistEntry&lt;/span&gt; picklistEntry : picklistEntries) {
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    System.&lt;span style=&#34;color:#a6e22e&#34;&gt;debug&lt;/span&gt;(picklistEntry.&lt;span style=&#34;color:#a6e22e&#34;&gt;getLabel&lt;/span&gt;());
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;では下記具体的な例を参照してください。&lt;/p&gt;</description>
     </item>
     
   </channel>

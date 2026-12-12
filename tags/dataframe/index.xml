@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>dataframe on Seiri Tech Blog</title>
+    <title>Dataframe on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/dataframe/</link>
-    <description>Recent content in dataframe on Seiri Tech Blog</description>
+    <description>Recent content in Dataframe on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Thu, 13 Jun 2024 19:34:56 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/dataframe/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Thu, 13 Jun 2024 19:34:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/python-dataframe/</guid>
-      <description>データフレーム（DataFrame）とは？その基礎から活用方法まで詳しく解説 現代のデータ分析において、データフレーム（DataFrame）は</description>
+      <description>&lt;h2 id=&#34;データフレームdataframeとはその基礎から活用方法まで詳しく解説&#34;&gt;データフレーム（DataFrame）とは？その基礎から活用方法まで詳しく解説&lt;/h2&gt;
+&lt;p&gt;現代のデータ分析において、データフレーム（DataFrame）は非常に重要な役割を果たしています。特に、Python のデータ分析ライブラリである Pandas におけるデータフレームは、その使いやすさと強力な機能で広く利用されています。本記事では、データフレームの基本概念から具体的な活用方法までを詳しく解説します。&lt;/p&gt;</description>
     </item>
     
   </channel>

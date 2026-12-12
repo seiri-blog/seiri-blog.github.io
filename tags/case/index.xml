@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/case/</link>
     <description>Recent content in Case on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Sat, 18 Apr 2026 18:59:05 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/case/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Sat, 18 Apr 2026 18:59:05 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-service-cloud-case-introduction/</guid>
-      <description>Service Cloud ケース管理 完全ガイド：設定から運用まで徹底解説 Service Cloudの中核機能である「ケース管理」は、カスタマーサポートの品質と効率を大きく左右し</description>
+      <description>&lt;h2 id=&#34;service-cloud-ケース管理-完全ガイド設定から運用まで徹底解説&#34;&gt;Service Cloud ケース管理 完全ガイド：設定から運用まで徹底解説&lt;/h2&gt;
+&lt;p&gt;Service Cloudの中核機能である「ケース管理」は、カスタマーサポートの品質と効率を大きく左右します。しかし実際には、「設定はしたけど現場で使われない」「データはあるが分析できない」といった問題もよく発生します。本記事では、ケース管理の具体的な設定方法と実務での運用ポイントを、初心者でも理解できるように解説します。&lt;/p&gt;</description>
     </item>
     
   </channel>

@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>actionbutton on Seiri Tech Blog</title>
+    <title>Actionbutton on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/actionbutton/</link>
-    <description>Recent content in actionbutton on Seiri Tech Blog</description>
+    <description>Recent content in Actionbutton on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Tue, 12 Jul 2022 16:09:43 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/actionbutton/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,10 @@
       <pubDate>Tue, 12 Jul 2022 16:09:43 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-action-button/</guid>
-      <description>目的 LWC のlightning-quick-action-panelモーダル画面の幅を調整できないため、 今回 Aura と LWC でのアクションボタンが表示した</description>
+      <description>&lt;h2 id=&#34;目的&#34;&gt;目的&lt;/h2&gt;
+&lt;p&gt;LWC の&lt;code&gt;lightning-quick-action-panel&lt;/code&gt;モーダル画面の幅を調整できないため、&lt;br /&gt;
+今回 Aura と LWC でのアクションボタンが表示したモーダル画面の高さと幅を調整できる方法を共有します。&lt;br /&gt;
+（※ExC 側も適用）&lt;/p&gt;</description>
     </item>
     
   </channel>

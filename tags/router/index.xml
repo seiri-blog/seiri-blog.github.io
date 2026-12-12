@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/router/</link>
     <description>Recent content in Router on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Fri, 16 Jul 2021 17:30:12 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/router/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,20 @@
       <pubDate>Fri, 16 Jul 2021 17:30:12 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/salesforce-lwc-router/</guid>
-      <description>目的 今回自分で開発した Salesforce 側使える LWC での画面遷移方法を紹介します。 構成図 lwc ├─router ├─myRouterContainer ├─pageA</description>
+      <description>&lt;h2 id=&#34;目的&#34;&gt;目的&lt;/h2&gt;
+&lt;p&gt;今回自分で開発した Salesforce 側使える LWC での画面遷移方法を紹介します。&lt;/p&gt;
+&lt;h2 id=&#34;構成図&#34;&gt;構成図&lt;/h2&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;   lwc
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    ├─router
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    ├─myRouterContainer
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    ├─pageA
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    ├─pageB
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;router コンポーネント&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/LWC%20Router1.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/LWC%20Router1.png&#34;
+        alt=&#34;LWC Router&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     
   </channel>

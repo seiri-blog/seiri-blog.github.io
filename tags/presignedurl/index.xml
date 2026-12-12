@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/presignedurl/</link>
     <description>Recent content in PresignedUrl on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Mon, 22 Nov 2021 16:48:56 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/presignedurl/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Mon, 22 Nov 2021 16:48:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/apex-create-aws-s3-sign-with-url/</guid>
-      <description>署名付き URL の説明 署名付き URL は、AWS S3（Simple Storage Service）のリソースに対して一時的なアクセス許可を付与するための URL です。通常、</description>
+      <description>&lt;h2 id=&#34;署名付き-url-の説明&#34;&gt;署名付き URL の説明&lt;/h2&gt;
+&lt;p&gt;署名付き URL は、AWS S3（Simple Storage Service）のリソースに対して一時的なアクセス許可を付与するための URL です。通常、S3 バケット内のオブジェクト（ファイル）に対して生成されます。&lt;/p&gt;</description>
     </item>
     
   </channel>

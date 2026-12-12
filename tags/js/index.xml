@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>js on Seiri Tech Blog</title>
+    <title>Js on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/js/</link>
-    <description>Recent content in js on Seiri Tech Blog</description>
+    <description>Recent content in Js on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Fri, 23 Jun 2023 19:04:08 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/js/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Fri, 23 Jun 2023 19:04:08 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/javascript-binary-search-tree/</guid>
-      <description>二分探索木（Binary Search Tree）とは 二分探索木（Binary Search Tree）は、効率的なデータの挿入、検索、削除を可能にするデータ構造です。</description>
+      <description>&lt;h2 id=&#34;二分探索木binary-search-treeとは&#34;&gt;二分探索木（Binary Search Tree）とは&lt;/h2&gt;
+&lt;p&gt;二分探索木（Binary Search Tree）は、効率的なデータの挿入、検索、削除を可能にするデータ構造です。二分探索木は、各ノードが最大 2 つの子ノードを持ち、以下の性質を満たす特殊な木構造です。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +25,8 @@
       <pubDate>Fri, 23 Jun 2023 18:59:33 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/javascript-bubble-sort/</guid>
-      <description>バブルソート（Bubble Sort）とは バブルソート（Bubble Sort）は、アルゴリズムの中でも比較的単純なソート方法の一つです。要素の</description>
+      <description>&lt;h2 id=&#34;バブルソートbubble-sortとは&#34;&gt;バブルソート（Bubble Sort）とは&lt;/h2&gt;
+&lt;p&gt;バブルソート（Bubble Sort）は、アルゴリズムの中でも比較的単純なソート方法の一つです。要素の比較と交換を繰り返し、配列を昇順または降順に整列します。&lt;/p&gt;</description>
     </item>
     
   </channel>

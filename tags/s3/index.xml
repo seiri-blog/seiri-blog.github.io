@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/s3/</link>
     <description>Recent content in S3 on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Mon, 19 Dec 2022 18:34:03 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/s3/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,47 @@
       <pubDate>Mon, 19 Dec 2022 18:34:03 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-file-transfer-tool-to-s3/</guid>
-      <description>準備 まずCloudBerry Explorerをアクセス 自分のメールアドレスを入力してから Download ボタン押下する ツールをダウンロードする ツールをイン</description>
+      <description>&lt;h2 id=&#34;準備&#34;&gt;準備&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;まず&lt;a href=&#34;https://www.msp360.com/explorer/windows/&#34;&gt;CloudBerry Explorer&lt;/a&gt;をアクセス&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/4a481b22-6fa6-82ee-d493-a1819dba9850.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/4a481b22-6fa6-82ee-d493-a1819dba9850.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;自分のメールアドレスを入力してから &lt;strong&gt;Download&lt;/strong&gt; ボタン押下する&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/a4783e16-b72a-b986-f6d5-2b72469a5430.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/a4783e16-b72a-b986-f6d5-2b72469a5430.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;ツールをダウンロードする&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/66011870-2dfb-b6dd-7d50-64289188b462.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/66011870-2dfb-b6dd-7d50-64289188b462.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;ツールをインストールする&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Next&lt;/strong&gt;ボタン押下&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/a6b32456-2e63-4971-814f-08a91db7bb4c.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/a6b32456-2e63-4971-814f-08a91db7bb4c.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;I Agree&lt;/strong&gt; ボタン押下する&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/f257634f-3b1f-062b-8a81-696d0798a67b.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/f257634f-3b1f-062b-8a81-696d0798a67b.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Install&lt;/strong&gt; ボタン押下する&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/9f39fd1a-e2fd-663e-eaaa-2c83037f46f8.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/9f39fd1a-e2fd-663e-eaaa-2c83037f46f8.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Finish&lt;/strong&gt; ボタン押下する&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/a09dd4eb-fe51-7001-ffb6-4881fa153654.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/a09dd4eb-fe51-7001-ffb6-4881fa153654.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     
     <item>
@@ -22,7 +64,8 @@
       <pubDate>Fri, 22 Jul 2022 11:54:52 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/amazons-s3/</guid>
-      <description>Amazon S3 とは Amazon Simple Storage Service (Amazon S3) は、業界をリードするスケーラビリティ、データ可用性、セキュリティ、およびパフォーマンスを提供するオブジェクトストレージサ</description>
+      <description>&lt;h2 id=&#34;amazon-s3-とは&#34;&gt;Amazon S3 とは&lt;/h2&gt;
+&lt;p&gt;Amazon Simple Storage Service (Amazon S3) は、業界をリードするスケーラビリティ、データ可用性、セキュリティ、およびパフォーマンスを提供するオブジェクトストレージサービスです。あらゆる規模や業界のお客様が、Amazon S3 を使用して、データレイク、ウェブサイト、モバイルアプリケーション、バックアップおよび復元、アーカイブ、エンタープライズアプリケーション、IoT デバイス、ビッグデータ分析など、広範なユースケースのデータを容量にかかわらず、保存して保護することができます。Amazon S3 には、特定のビジネス、組織、コンプライアンスの要件を満たすために、データへのアクセスを最適化、整理、設定できる管理機能があります。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -31,7 +74,15 @@
       <pubDate>Fri, 21 Jan 2022 12:15:55 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/amplify-setup-s3-and-operation/</guid>
-      <description>準備 1.amplify add storageコマンドで、S3 を追加する amplify add storage ? Please select from one of the below mentioned services (Use arrow keys) ❯ Content (Images, audio, video, etc.) NoSQL Database 2.amplify pushコマンドで作成した S3 を AWS にデプロイ</description>
+      <description>&lt;h2 id=&#34;準備&#34;&gt;準備&lt;/h2&gt;
+&lt;p&gt;1.&lt;code&gt;amplify add storage&lt;/code&gt;コマンドで、S3 を追加する&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;amplify add storage
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;? Please select from one of the below mentioned services (Use arrow keys)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;❯ Content (Images, audio, video, etc.)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  NoSQL Database
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;2.&lt;code&gt;amplify push&lt;/code&gt;コマンドで作成した S3 を AWS にデプロイし、&lt;br /&gt;
+　 AWS の&lt;code&gt;S3&lt;/code&gt;サービスへ反映する&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -40,7 +91,10 @@
       <pubDate>Mon, 27 Dec 2021 16:14:46 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-lambda-by-s3-file-tmp-directory-save/</guid>
-      <description>tmp ディレクトリ説明 各実行環境は、/tmp ディレクトリ内の 512 MB~ 10240 MB のディスク領域を提供します。ディレクトリのコンテンツは、実行環境が停止された</description>
+      <description>&lt;h2 id=&#34;tmp-ディレクトリ説明&#34;&gt;tmp ディレクトリ説明&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;各実行環境は、&lt;code&gt;/tmp&lt;/code&gt; ディレクトリ内の &lt;code&gt;512 MB&lt;/code&gt;~ &lt;code&gt;10240 MB&lt;/code&gt; のディスク領域を提供します。ディレクトリのコンテンツは、実行環境が停止された際に維持され、複数の呼び出しに使用できる一時的なキャッシュを提供します。キャッシュに保存したデータが存在するかどうかを確認するための追加コードを追加できます。デプロイのサイズ制限の詳細については、「&lt;a href=&#34;https://docs.aws.amazon.com/ja_jp/lambda/latest/dg/gettingstarted-limits.html&#34;&gt;Lambda クォータ&lt;/a&gt;」を参照してください。&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     
     <item>
@@ -49,7 +103,8 @@
       <pubDate>Mon, 22 Nov 2021 16:48:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/apex-create-aws-s3-sign-with-url/</guid>
-      <description>署名付き URL の説明 署名付き URL は、AWS S3（Simple Storage Service）のリソースに対して一時的なアクセス許可を付与するための URL です。通常、</description>
+      <description>&lt;h2 id=&#34;署名付き-url-の説明&#34;&gt;署名付き URL の説明&lt;/h2&gt;
+&lt;p&gt;署名付き URL は、AWS S3（Simple Storage Service）のリソースに対して一時的なアクセス許可を付与するための URL です。通常、S3 バケット内のオブジェクト（ファイル）に対して生成されます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -58,7 +113,32 @@
       <pubDate>Wed, 28 Jul 2021 13:02:56 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/lwc-by-aws-3-and-operation/</guid>
-      <description>1.目的 今回 LWC 中に AWS の SDK for javascript で S3 と連携する方法を共有します。 2.前提 2.1.AWS S3 バケット Cross-Origin Resource Sharing (CORS)の設定 [ { &amp;#34;AllowedHeaders&amp;#34;: [&amp;#34;*&amp;#34;], &amp;#34;AllowedMethods&amp;#34;: [&amp;#34;HEAD&amp;#34;, &amp;#34;GET&amp;#34;, &amp;#34;PUT&amp;#34;, &amp;#34;POST&amp;#34;, &amp;#34;DELETE&amp;#34;], &amp;#34;AllowedOrigins&amp;#34;: [&amp;#34;*&amp;#34;], &amp;#34;ExposeHeaders&amp;#34;: [&amp;#34;ETag&amp;#34;] } ] 2.2.Salesforce 側</description>
+      <description>&lt;h2 id=&#34;1目的&#34;&gt;1.目的&lt;/h2&gt;
+&lt;p&gt;今回 LWC 中に AWS の SDK for javascript で S3 と連携する方法を共有します。&lt;/p&gt;
+&lt;h2 id=&#34;2前提&#34;&gt;2.前提&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;2.1.AWS S3 バケット Cross-Origin Resource Sharing (CORS)の設定&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-json&#34; data-lang=&#34;json&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;[
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  {
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;&amp;#34;AllowedHeaders&amp;#34;&lt;/span&gt;: [&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;*&amp;#34;&lt;/span&gt;],
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;&amp;#34;AllowedMethods&amp;#34;&lt;/span&gt;: [&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;HEAD&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;GET&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;PUT&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;POST&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;DELETE&amp;#34;&lt;/span&gt;],
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;&amp;#34;AllowedOrigins&amp;#34;&lt;/span&gt;: [&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;*&amp;#34;&lt;/span&gt;],
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;&amp;#34;ExposeHeaders&amp;#34;&lt;/span&gt;: [&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;ETag&amp;#34;&lt;/span&gt;]
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  }
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;]
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;2.2.Salesforce 側静的リソースに AWS の SDK をアップロードする&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/816d13f2-28f5-67c5-84ac-f4188ce873c3.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/816d13f2-28f5-67c5-84ac-f4188ce873c3.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;2.3.Salesforce 側 CSP 信頼済みサイトの設定&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/a2e8aa58-c4fb-79ca-f1b5-c4117c2c7e03.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/a2e8aa58-c4fb-79ca-f1b5-c4117c2c7e03.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     
   </channel>

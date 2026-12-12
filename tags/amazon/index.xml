@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/amazon/</link>
     <description>Recent content in Amazon on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Mon, 19 Dec 2022 18:34:03 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/amazon/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,47 @@
       <pubDate>Mon, 19 Dec 2022 18:34:03 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-file-transfer-tool-to-s3/</guid>
-      <description>準備 まずCloudBerry Explorerをアクセス 自分のメールアドレスを入力してから Download ボタン押下する ツールをダウンロードする ツールをイン</description>
+      <description>&lt;h2 id=&#34;準備&#34;&gt;準備&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;まず&lt;a href=&#34;https://www.msp360.com/explorer/windows/&#34;&gt;CloudBerry Explorer&lt;/a&gt;をアクセス&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/4a481b22-6fa6-82ee-d493-a1819dba9850.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/4a481b22-6fa6-82ee-d493-a1819dba9850.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;自分のメールアドレスを入力してから &lt;strong&gt;Download&lt;/strong&gt; ボタン押下する&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/a4783e16-b72a-b986-f6d5-2b72469a5430.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/a4783e16-b72a-b986-f6d5-2b72469a5430.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;ツールをダウンロードする&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/66011870-2dfb-b6dd-7d50-64289188b462.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/66011870-2dfb-b6dd-7d50-64289188b462.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;ツールをインストールする&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Next&lt;/strong&gt;ボタン押下&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/a6b32456-2e63-4971-814f-08a91db7bb4c.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/a6b32456-2e63-4971-814f-08a91db7bb4c.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;I Agree&lt;/strong&gt; ボタン押下する&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/f257634f-3b1f-062b-8a81-696d0798a67b.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/f257634f-3b1f-062b-8a81-696d0798a67b.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Install&lt;/strong&gt; ボタン押下する&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/9f39fd1a-e2fd-663e-eaaa-2c83037f46f8.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/9f39fd1a-e2fd-663e-eaaa-2c83037f46f8.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Finish&lt;/strong&gt; ボタン押下する&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://seiri-blog.github.io/images/a09dd4eb-fe51-7001-ffb6-4881fa153654.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/a09dd4eb-fe51-7001-ffb6-4881fa153654.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     
     <item>
@@ -22,7 +64,8 @@
       <pubDate>Fri, 22 Jul 2022 16:42:09 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/amazon-api-gateway/</guid>
-      <description>Amazon API Gateway とは Amazon API Gateway は、あらゆる規模の REST、HTTP、および WebSocket API を作成、公開、維持、モニタリング、およびセキュア化するための AWS のサービスです</description>
+      <description>&lt;h1 id=&#34;amazon-api-gateway-とは&#34;&gt;Amazon API Gateway とは&lt;/h1&gt;
+&lt;p&gt;Amazon API Gateway は、あらゆる規模の REST、HTTP、および WebSocket API を作成、公開、維持、モニタリング、およびセキュア化するための AWS のサービスです。API 開発者は、AWS または他のウェブサービス、AWS クラウドに保存されているデータにアクセスする API を作成できます。API Gateway API デベロッパーとして、独自のクライアントアプリケーションで使用するための API を作成できます。または、API をサードパーティーのアプリ開発者に対して使用可能にできます。詳細については、「API Gateway を使用するユーザー」を参照してください。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -31,7 +74,9 @@
       <pubDate>Thu, 14 Jul 2022 16:33:15 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/aws-dynamodb/</guid>
-      <description>Amazon DynamoDB とは Amazon DynamoDB デベロッパーガイド Amazon DynamoDB は、フルマネージドの NoSQL データベースサービスであり、高速で予測可能なパフォーマンスとシームレスな拡張性が特長</description>
+      <description>&lt;h2 id=&#34;amazon-dynamodb-とは&#34;&gt;Amazon DynamoDB とは&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Amazon DynamoDB デベロッパーガイド&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Amazon DynamoDB は、フルマネージドの NoSQL データベースサービスであり、高速で予測可能なパフォーマンスとシームレスな拡張性が特長です。DynamoDB を使用すると、ディストリビューションデータベースの運用とスケーリングに伴う管理作業をまかせることができるため、ハードウェアのプロビジョニング、設定と構成、レプリケーション、ソフトウェアパッチ適用、クラスタースケーリングなどを自分で行う必要はなくなります。また、DynamoDB も保管時の暗号化を提供し、機密データの保護における負担と複雑な作業を解消します。詳細については、「&lt;a href=&#34;https://docs.aws.amazon.com/ja_jp/amazondynamodb/latest/developerguide/EncryptionAtRest.html&#34;&gt;保管時の DynamoDB 暗号化&lt;/a&gt;」を参照してください。&lt;/p&gt;</description>
     </item>
     
   </channel>

@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>homebrew on Seiri Tech Blog</title>
+    <title>Homebrew on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/homebrew/</link>
-    <description>Recent content in homebrew on Seiri Tech Blog</description>
+    <description>Recent content in Homebrew on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Thu, 13 Jun 2024 20:15:39 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/homebrew/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Thu, 13 Jun 2024 20:15:39 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/how-mac-to-install-home-brew/</guid>
-      <description>MacにHomebrewをインストールする方法 Homebrew（ホームブリュー）は、Mac OS向けのパッケージ管理システムで、ターミナルから</description>
+      <description>&lt;h2 id=&#34;macにhomebrewをインストールする方法&#34;&gt;MacにHomebrewをインストールする方法&lt;/h2&gt;
+&lt;p&gt;Homebrew（ホームブリュー）は、Mac OS向けのパッケージ管理システムで、ターミナルから簡単にさまざまなソフトウェアやパッケージをインストールできます。Homebrewをインストールする方法について、以下に手順を説明します。&lt;/p&gt;</description>
     </item>
     
   </channel>

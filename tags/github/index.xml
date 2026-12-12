@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>github on Seiri Tech Blog</title>
+    <title>GitHub on Seiri Tech Blog</title>
     <link>https://seiri-blog.github.io/tags/github/</link>
-    <description>Recent content in github on Seiri Tech Blog</description>
+    <description>Recent content in GitHub on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Mon, 29 Jun 2026 11:03:21 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/github/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,9 @@
       <pubDate>Mon, 29 Jun 2026 11:03:21 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/github-action-private-repos-push-to-public-repos/</guid>
-      <description>GitHub Actionを利用し、Privateリポジトリのものを、をPublicリポジトリへプッシュする方法を説明したいと思います。 リポジトリ構成 今</description>
+      <description>&lt;p&gt;GitHub Actionを利用し、Privateリポジトリのものを、をPublicリポジトリへプッシュする方法を説明したいと思います。&lt;/p&gt;
+&lt;h2 id=&#34;リポジトリ構成&#34;&gt;リポジトリ構成&lt;/h2&gt;
+&lt;p&gt;今回の構成は以下の通りです。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +26,14 @@
       <pubDate>Tue, 21 Apr 2026 20:43:58 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/github-copilot-how-to-make-and-use-agent-introduction/</guid>
-      <description>はじめに GitHub Copilot を使っていて、こんなこと思ったことないですか？ 毎回同じ説明を書くのがダルい 出てくるコードの品質がバラバラ チームで使うと統一感がな</description>
+      <description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;
+&lt;p&gt;GitHub Copilot を使っていて、こんなこと思ったことないですか？&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;毎回同じ説明を書くのがダルい&lt;/li&gt;
+&lt;li&gt;出てくるコードの品質がバラバラ&lt;/li&gt;
+&lt;li&gt;チームで使うと統一感がない&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;その原因はシンプルです👇&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -31,7 +42,12 @@
       <pubDate>Tue, 21 Apr 2026 20:37:58 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/github-copilot-introduction/</guid>
-      <description>はじめに 「AIがコード書いてくれるらしい」 そんなノリで GitHub Copilot を触ってみて、 👉 思ったより微妙 👉 結局あまり使ってない …こうなってる人、かなり多いで</description>
+      <description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;
+&lt;p&gt;「AIがコード書いてくれるらしい」&lt;br /&gt;
+そんなノリで GitHub Copilot を触ってみて、&lt;/p&gt;
+&lt;p&gt;👉 思ったより微妙&lt;br /&gt;
+👉 結局あまり使ってない&lt;/p&gt;
+&lt;p&gt;…こうなってる人、かなり多いです。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -40,7 +56,8 @@
       <pubDate>Thu, 28 Sep 2023 09:49:57 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/how-to-make-gitignore/</guid>
-      <description>.gitignore 説明 .gitignoreファイルは、Git リポジトリ内で管理されないファイルやディレクトリを指定するための設定ファイルです。このファイルに</description>
+      <description>&lt;h2 id=&#34;gitignore-説明&#34;&gt;.gitignore 説明&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;.gitignore&lt;/code&gt;ファイルは、Git リポジトリ内で管理されないファイルやディレクトリを指定するための設定ファイルです。このファイルにリストされたファイルやディレクトリは、Git のバージョン管理から除外されます。&lt;code&gt;.gitignore&lt;/code&gt;ファイルを使用することで、不要なファイルやディレクトリがリポジトリに含まれないようにすることができ、Git 操作をより効果的に管理できます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -49,7 +66,36 @@
       <pubDate>Mon, 17 Apr 2023 12:53:09 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/create-hugo-site/</guid>
-      <description>環境構築 今回は Win11 システムでの環境構築方法を説明致します。 下記 URL で hugo をダウロードする https://github.com/gohugoio/hugo/releases/download/v0.111.3/hugo_extended_0.111.3_windows-amd64.zip ※上記ダウンロードできない場合直接 https://github.com/gohugoio/hugo/releases にアクセスして、Wi</description>
+      <description>&lt;h2 id=&#34;環境構築&#34;&gt;環境構築&lt;/h2&gt;
+&lt;p&gt;今回は Win11 システムでの環境構築方法を説明致します。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;下記 URL で hugo をダウロードする&lt;br /&gt;
+&lt;a href=&#34;https://github.com/gohugoio/hugo/releases/download/v0.111.3/hugo_extended_0.111.3_windows-amd64.zip&#34;&gt;https://github.com/gohugoio/hugo/releases/download/v0.111.3/hugo_extended_0.111.3_windows-amd64.zip&lt;/a&gt;&lt;br /&gt;
+※上記ダウンロードできない場合直接 &lt;a href=&#34;https://github.com/gohugoio/hugo/releases&#34;&gt;https://github.com/gohugoio/hugo/releases&lt;/a&gt; にアクセスして、Windows のバージョンをダウンロードしてくだい。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ダウンロードしたファイルを解凍する&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;C&lt;/code&gt;ドライブに &lt;code&gt;c:/hugo/bin&lt;/code&gt; フォルダを作成する&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;解凍したファイルに &lt;code&gt;hugo.exe&lt;/code&gt; を &lt;code&gt;c:/hugo/bin&lt;/code&gt; に移動する&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/fa606ea9-3bdc-40d5-5c79-8ffe1d3b0afd.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/fa606ea9-3bdc-40d5-5c79-8ffe1d3b0afd.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;システム環境変数設定を開いて、Path に&lt;code&gt;c:/hugo/bin&lt;/code&gt;を追加して保存する&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/205112d6-f4ab-2111-bc46-3d29526ce201.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/205112d6-f4ab-2111-bc46-3d29526ce201.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;最後は &lt;code&gt;cmd&lt;/code&gt;を起動してい&lt;code&gt;hugo version&lt;/code&gt;を実行する&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/31c483b8-81e1-69f3-ac2e-4533e13e8e5e.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/31c483b8-81e1-69f3-ac2e-4533e13e8e5e.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     
     <item>
@@ -58,7 +104,41 @@
       <pubDate>Sat, 25 Mar 2023 16:46:55 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/how-to-setup-github-profile/</guid>
-      <description>GitHub プロファイルを作成するには、以下の手順を実行します。 GitHub にログインし、右上のアイコンをクリックして、ドロップダウンメニューを表示します。 Your p</description>
+      <description>&lt;h2 id=&#34;github-プロファイルを作成するには以下の手順を実行します&#34;&gt;GitHub プロファイルを作成するには、以下の手順を実行します。&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;GitHub にログインし、右上のアイコンをクリックして、ドロップダウンメニューを表示します。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/a2eceb82-542a-1505-fac9-5fbc713f05d1.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/a2eceb82-542a-1505-fac9-5fbc713f05d1.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;Your profile&lt;/code&gt;をクリックして、プロフィールページに移動します。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/5dda3cff-c4eb-dc14-1659-98f56c55a38f.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/5dda3cff-c4eb-dc14-1659-98f56c55a38f.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;Edit profile&lt;/code&gt;をクリックして、プロフィールを編集します。ここで、プロフィール画像、名前、所属、自己紹介などを編集することができます。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/65efbf79-e1e8-b61e-b94b-05d400d6af33.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/65efbf79-e1e8-b61e-b94b-05d400d6af33.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/04a62370-749d-c172-4ea6-b1b96b0feb7e.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/04a62370-749d-c172-4ea6-b1b96b0feb7e.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;Profile README&lt;/code&gt;を追加するには、新しいリポジトリを作成します。リポジトリ名は&lt;code&gt;\&amp;lt;username&amp;gt;/\&amp;lt;username&amp;gt;&lt;/code&gt;としてください。例えば、あなたのユーザー名が&lt;code&gt;RyuSeiri&lt;/code&gt;の場合、リポジトリ名は&lt;code&gt;RyuSeiri/RyuSeiri&lt;/code&gt;となります。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/f955cc20-0bca-fdf7-7679-2f7ce0a29d9e.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/f955cc20-0bca-fdf7-7679-2f7ce0a29d9e.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;Create README&lt;/code&gt;をクリックして、README ファイルを作成します。&lt;code&gt;README.MD&lt;/code&gt; ファイルには、プロフィールの詳細を記述できます。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/2e50a1bd-57f6-68dc-a05d-9af356029fe2.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/2e50a1bd-57f6-68dc-a05d-9af356029fe2.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;リポジトリを公開すると、プロフィールページに &lt;code&gt;README.MD&lt;/code&gt; が表示されます。&lt;br /&gt;
+&lt;a href=&#34;https://seiri-blog.github.io/images/9176c06d-5080-7393-c9ae-0d6318487707.png&#34; target=&#34;_blank&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://seiri-blog.github.io/images/9176c06d-5080-7393-c9ae-0d6318487707.png&#34;
+        alt=&#34;image.png&#34;  /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     
     <item>
@@ -67,7 +147,11 @@
       <pubDate>Thu, 09 Feb 2023 10:19:33 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/how-easy-to-use-github/</guid>
-      <description>Github とは GitHub は、ソフトウェア開発用のバージョン管理と協力サービスを提供する Web ベースのプラットフォームです。開発者はコードを保存し管理し、変更を追</description>
+      <description>&lt;h2 id=&#34;github-とは&#34;&gt;Github とは&lt;/h2&gt;
+&lt;p&gt;GitHub は、ソフトウェア開発用のバージョン管理と協力サービスを提供する Web ベースのプラットフォームです。開発者はコードを保存し管理し、変更を追跡し、他のチームメンバーとのプロジェクトに参加することができます。&lt;br /&gt;
+GitHub はバグトラッキング、機能リクエスト、プロジェクト管理、Wiki などの他の機能も提供しており、開発者がプロジェクトをより管理するのに役立ちます。&lt;br /&gt;
+コアの機能に加えて、GitHub はオープンソースソフトウェア開発のハブとしても使用されており、開発者は多種多様なオープンソースプロジェクトに貢献し共有することができます。&lt;br /&gt;
+全体として、GitHub はソフトウェア開発と協力のための人気のあるプラットフォームであり、世界中のあらゆる規模の開発者や組織が使用しています。&lt;/p&gt;</description>
     </item>
     
   </channel>

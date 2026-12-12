@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/openai/</link>
     <description>Recent content in OpenAI on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Mon, 12 Dec 2022 19:48:11 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/openai/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Mon, 12 Dec 2022 19:48:11 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/story-about-openai/</guid>
-      <description>OpenAI とは OpenAI は人工知能の研究を行う非営利団体です。OpenAI は 2015 年にエリック・シュミット氏、イーサン・アシマー氏、ジョン・ピータース氏、ブロン</description>
+      <description>&lt;h2 id=&#34;openai-とは&#34;&gt;OpenAI とは&lt;/h2&gt;
+&lt;p&gt;OpenAI は人工知能の研究を行う非営利団体です。OpenAI は 2015 年にエリック・シュミット氏、イーサン・アシマー氏、ジョン・ピータース氏、ブロントン・ベンス氏、イーライ・ミスライ氏、サミ・ゼリック氏によって設立されました。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -22,7 +25,8 @@
       <pubDate>Mon, 12 Dec 2022 18:27:05 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/story-about-gpt3/</guid>
-      <description>GPT とは GPT は Generative Pretrained Transformer の略で、トランスフォーマーを使った言語モデルの一種です。GPT は大量の文章データを分析し、それらから文章を生成することができ</description>
+      <description>&lt;h2 id=&#34;gpt-とは&#34;&gt;GPT とは&lt;/h2&gt;
+&lt;p&gt;GPT は Generative Pretrained Transformer の略で、トランスフォーマーを使った言語モデルの一種です。GPT は大量の文章データを分析し、それらから文章を生成することができます。GPT は人間が書いた文章を理解し、文章を生成する能力が高く、さまざまなトピックについて話すことができます。&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -31,7 +35,15 @@
       <pubDate>Sat, 10 Dec 2022 10:47:15 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/openai-how-to-use/</guid>
-      <description>ChatGPT とは ChatGPT は、OpenAI が開発した大規模な言語処理の人工知能モデルです。GPT は「Generative Pre-trained Transformer」の略で、「生</description>
+      <description>&lt;h2 id=&#34;chatgpt-とは&#34;&gt;ChatGPT とは&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;ChatGPT は、OpenAI が開発した大規模な言語処理の人工知能モデルです。GPT は「Generative Pre-trained Transformer」の略で、「生成的な事前学習トランスフォーマー」という意味です。&lt;/li&gt;
+&lt;li&gt;ChatGPT は、GPT のバリエーションのひとつで、自然言語を理解し、応答することができるようにトレーニングされています。&lt;/li&gt;
+&lt;li&gt;ChatGPT は、質問応答、文章生成、対話生成など、様々なタスクに使用することができます。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;chatgpt-の使い方&#34;&gt;ChatGPT の使い方&lt;/h2&gt;
+&lt;p&gt;今回では ChatGPT の使い方はアカウント作成から説明します。&lt;br /&gt;
+具体的なやり方は下記となりますので、ご参照いただければと思います。&lt;/p&gt;</description>
     </item>
     
   </channel>

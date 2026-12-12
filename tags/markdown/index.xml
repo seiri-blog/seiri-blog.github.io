@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/markdown/</link>
     <description>Recent content in Markdown on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Fri, 13 Jan 2023 00:10:08 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/markdown/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,23 @@
       <pubDate>Fri, 13 Jan 2023 00:10:08 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/markdown-notation/</guid>
-      <description>Markdown 記法 見出し 先頭に#をつけることによって見出しになります。見出しのレベルは#の数で表現します。 # 見出し1 ## 見出し2 ### 見出し3 #### 見出し4 ##### 見出</description>
+      <description>&lt;h1 id=&#34;markdown-記法&#34;&gt;Markdown 記法&lt;/h1&gt;
+&lt;h2 id=&#34;見出し&#34;&gt;見出し&lt;/h2&gt;
+&lt;p&gt;先頭に&lt;code&gt;#&lt;/code&gt;をつけることによって見出しになります。見出しのレベルは&lt;code&gt;#&lt;/code&gt;の数で表現します。&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;# 見出し1
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;## 見出し2
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;### 見出し3
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;#### 見出し4
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;##### 見出し5
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;###### 見出し6
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h1 id=&#34;見出し-1&#34;&gt;見出し 1&lt;/h1&gt;
+&lt;h2 id=&#34;見出し-2&#34;&gt;見出し 2&lt;/h2&gt;
+&lt;h3 id=&#34;見出し-3&#34;&gt;見出し 3&lt;/h3&gt;
+&lt;h4 id=&#34;見出し-4&#34;&gt;見出し 4&lt;/h4&gt;
+&lt;h5 id=&#34;見出し-5&#34;&gt;見出し 5&lt;/h5&gt;
+&lt;h6 id=&#34;見出し-6&#34;&gt;見出し 6&lt;/h6&gt;
+&lt;h2 id=&#34;改行記法&#34;&gt;改行記法&lt;/h2&gt;
+&lt;p&gt;空行を挟むことで段落となります。&lt;/p&gt;</description>
     </item>
     
   </channel>

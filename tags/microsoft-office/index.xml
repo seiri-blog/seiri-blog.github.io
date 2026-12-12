@@ -5,6 +5,8 @@
     <link>https://seiri-blog.github.io/tags/microsoft-office/</link>
     <description>Recent content in Microsoft Office on Seiri Tech Blog</description>
     <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    
     <copyright>2026 Seiri All rights reserved</copyright>
     <lastBuildDate>Wed, 18 Dec 2024 18:10:10 +0900</lastBuildDate><atom:link href="https://seiri-blog.github.io/tags/microsoft-office/index.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -13,7 +15,8 @@
       <pubDate>Wed, 18 Dec 2024 18:10:10 +0900</pubDate>
       
       <guid>https://seiri-blog.github.io/posts/mac-uninstall-microsoft-office/</guid>
-      <description>Mac で Office ソフトウェアをアンインストールする方法 Microsoft Office は多くの人にとって必要不可欠なツールですが、不要になった場合や新しいバージョンに移行したい場</description>
+      <description>&lt;h2 id=&#34;mac-で-office-ソフトウェアをアンインストールする方法&#34;&gt;Mac で Office ソフトウェアをアンインストールする方法&lt;/h2&gt;
+&lt;p&gt;Microsoft Office は多くの人にとって必要不可欠なツールですが、不要になった場合や新しいバージョンに移行したい場合には、アンインストールが必要になることがあります。以下では、Mac で Microsoft Office を完全にアンインストールする手順を詳しく説明します。&lt;/p&gt;</description>
     </item>
     
   </channel>
